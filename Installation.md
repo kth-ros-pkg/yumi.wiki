@@ -1,12 +1,40 @@
 # Dependencies
 
+We have tested this package with ROS Kinetic Kame and Ubuntu 16.04, 64 bits, so we recommend this setup.
+
+To install the dependencies for this package run the following commands in a terminal:
+
+```
+sudo apt-get install ros-kinetic-control-toolbox ros-kinetic-controller-interface ros-kinetic-controller-manager ros-kinetic-joint-limits-interface ros-kinetic-transmission-interface ros-kinetic-moveit-core ros-kinetic-moveit-planners ros-kinetic-moveit-ros-planning
+```
+
+# Create the YuMi ROS Workspace
+Run the following commands in a terminal:
+
+```
+mkdir -p yumi_depends_ws/src
+cd yumi_depends_ws/src
+catkin_init_workspace
+cd ..
+echo "export YUMI_WS='${pwd}'" >> ~/.bashrc
+echo "source $YUMI_WS/devel/setup.bash" >> ~/.bashrc
+```
 
 
-# Creating YuMi ROS Workspace
+# Clone the YuMi ROS packages:
+
+```
+git clone https://github.com/OrebroUniversity/industrial_core.git
+git clone https://github.com/ros-industrial/abb.git
+git clone git@gits-15.sys.kth.se:RPL-Internal/abb_experimental.git
+git clone https://github.com/kth-ros-pkg/yumi.git
+```
 
 
 
-# Building the packages
+# Build everything
 
-
-
+```
+cd $YUMI_WS
+catkin_make -DCMAKE_BUILD_TYPE=Release
+```
