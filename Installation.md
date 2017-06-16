@@ -16,7 +16,7 @@ mkdir -p yumi_depends_ws/src
 cd yumi_depends_ws/src
 catkin_init_workspace
 cd ..
-echo "export YUMI_WS='${pwd}'" >> ~/.bashrc
+echo "export YUMI_WS='$(pwd)'" >> ~/.bashrc
 echo "source $YUMI_WS/devel/setup.bash" >> ~/.bashrc
 ```
 
