@@ -1,6 +1,7 @@
 # Dependencies
 
-We have tested this package with Ubuntu 16.04 64 bits and ROS Kinetic Kame, so it is the recommended one.
+We have tested this package with **Ubuntu 16.04 64 bits and ROS Kinetic Kame**.
+
 
 To install the dependencies for this package run the following commands in a terminal:
 
