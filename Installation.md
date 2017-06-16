@@ -18,7 +18,7 @@ catkin_init_workspace
 cd ..
 catkin_make
 echo "export YUMI_WS='$(pwd)'" >> ~/.bashrc
-echo "source $YUMI_WS/devel/setup.bash" >> ~/.bashrc
+echo "source $$(pwd)/devel/setup.bash" >> ~/.bashrc
 ```
 
 
