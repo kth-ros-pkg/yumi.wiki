@@ -26,7 +26,7 @@ bash
 # Clone the YuMi ROS packages:
 
 ```
-cd $YUMI_WS
+cd $YUMI_WS/src
 git clone https://github.com/OrebroUniversity/industrial_core.git
 git clone https://github.com/ros-industrial/abb.git
 git clone git@gits-15.sys.kth.se:RPL-Internal/abb_experimental.git
