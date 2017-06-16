@@ -5,8 +5,7 @@ We have tested this package with Ubuntu 16.04 64 bits and ROS Kinetic Kame, so i
 To install the dependencies for this package run the following commands in a terminal:
 
 ```
-sudo apt-get install 
-protobuf-compiler \\
+sudo apt-get install protobuf-compiler \\
 protobuf-c-compiler \\
 ros-kinetic-control-toolbox \\
 ros-kinetic-controller-interface \\
