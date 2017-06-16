@@ -38,7 +38,7 @@ bash
 ```
 cd $YUMI_WS/src
 git clone https://github.com/OrebroUniversity/industrial_core.git
-sed '4 i add_compile_options(-std=c++11)' industrial_core/industrial_trajectory_filters/CMakeLists.txt
+sed -i '4 i add_compile_options(-std=c++11)' industrial_core/industrial_trajectory_filters/CMakeLists.txt
 git clone https://github.com/ros-industrial/abb.git
 rm -rf abb/abb_irb4400_support abb/abb_resources
 git clone git@gits-15.sys.kth.se:RPL-Internal/abb_experimental.git
