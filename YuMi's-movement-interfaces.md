@@ -1,6 +1,6 @@
 Depending on what you want to use YuMi for, you may make use of one of the following movement interfaces:
 
-1. **Trajectory control through RobotWebServices**: This interface has a bandwidth of about 10Hz. If you are interested only in driving YuMi arms to certain positions, it might be a good choice. _Fully compatible with MoveIt!_
+1. **Trajectory control through RobotWebServices**: This interface has a bandwidth of about 10Hz. If you are interested only in driving YuMi arms to certain positions, it might be a good choice. Interface: actionlib. _Fully compatible with MoveIt!_
 
 1. **Position control through RobotWebServices**: This interface has a bandwidth of about 10Hz. If you are interested only in driving YuMi arms to certain positions, it might be a good choice. Interface: ROS control. _Not compatible with MoveIt!_
 
