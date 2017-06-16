@@ -5,16 +5,17 @@ We have tested this package with Ubuntu 16.04 64 bits and ROS Kinetic Kame, so i
 To install the dependencies for this package run the following commands in a terminal:
 
 ```
-sudo apt-get install protobuf-compiler \\
-protobuf-c-compiler \\
-ros-kinetic-control-toolbox \\
-ros-kinetic-controller-interface \\
-ros-kinetic-controller-manager \\
-ros-kinetic-joint-limits-interface \\
-ros-kinetic-transmission-interface \\
-ros-kinetic-moveit-core \\
-ros-kinetic-moveit-planners \\
-ros-kinetic-moveit-ros-planning
+sudo apt-get install 
+        protobuf-compiler \
+        protobuf-c-compiler \
+        ros-kinetic-control-toolbox \
+        ros-kinetic-controller-interface \
+        ros-kinetic-controller-manager \
+        ros-kinetic-joint-limits-interface \
+        ros-kinetic-transmission-interface \
+        ros-kinetic-moveit-core \
+        ros-kinetic-moveit-planners \
+        ros-kinetic-moveit-ros-planning
 ```
 
 # Create the YuMi ROS Workspace
