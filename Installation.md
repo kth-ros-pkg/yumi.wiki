@@ -19,12 +19,14 @@ cd ..
 catkin_make
 echo "export YUMI_WS='$(pwd)'" >> ~/.bashrc
 echo "source $(pwd)/devel/setup.bash" >> ~/.bashrc
+bash
 ```
 
 
 # Clone the YuMi ROS packages:
 
 ```
+cd $YUMI_WS
 git clone https://github.com/OrebroUniversity/industrial_core.git
 git clone https://github.com/ros-industrial/abb.git
 git clone git@gits-15.sys.kth.se:RPL-Internal/abb_experimental.git
