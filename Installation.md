@@ -13,6 +13,12 @@ sudo apt-get install \
         ros-kinetic-controller-interface \
         ros-kinetic-controller-manager \
         ros-kinetic-joint-limits-interface \
+        ros-kinetic-joint-state-publisher \
+        ros-kinetic-joint-state-controller \
+        ros-kinetic-joint-trajectory-controller \
+        ros-kinetic-position-controllers \
+        ros-kinetic-velocity-controllers \
+        ros-kinetic-effort-controllers \
         ros-kinetic-transmission-interface \
         ros-kinetic-moveit-core \
         ros-kinetic-moveit-planners \
