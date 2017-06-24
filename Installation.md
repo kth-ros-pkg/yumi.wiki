@@ -22,7 +22,10 @@ sudo apt-get install \
         ros-kinetic-transmission-interface \
         ros-kinetic-moveit-core \
         ros-kinetic-moveit-planners \
-        ros-kinetic-moveit-ros-planning
+        ros-kinetic-moveit-ros-planning }
+        ros-kinetic-assimp-devel
+
+sudo pip install --upgrade pyassimp
 ```
 
 # Create the YuMi ROS Workspace
