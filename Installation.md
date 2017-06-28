@@ -54,7 +54,7 @@ rm -rf abb/abb_irb4400_support abb/abb_resources
 git clone git@gits-15.sys.kth.se:RPL-Internal/abb_experimental.git  ## You need to set up your KTH-git public key first
 git clone https://github.com/kth-ros-pkg/yumi.git
 cd yumi
-git checkout origin/new_doxygen
+git checkout origin/egm_modifications
 ```
 
 
