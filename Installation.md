@@ -65,3 +65,22 @@ git checkout origin/egm_modifications
 cd $YUMI_WS
 catkin_make -DCMAKE_BUILD_TYPE=Release
 ```
+
+
+
+# Checkout recent changes in the yumi package:
+
+**Warning**: this will erase any changes you have made to the original yumi package. Hence, save any changes made to the repo before running the commands shown below.
+
+
+```
+cd $YUMI_WS
+rm -rf build/ devel/
+cd src/
+rm -rf yumi
+git clone https://github.com/kth-ros-pkg/yumi.git
+cd yumi
+git checkout origin/egm_modifications
+cd $YUMI_WS
+catkin_make -DCMAKE_BUILD_TYPE=Release
+```
