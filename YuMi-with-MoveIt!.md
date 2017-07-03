@@ -1,6 +1,6 @@
-# MoveGroups
+## MoveGroups
 
-YuMi can be manipulated using its _left arm_, _right arm_, or _both arms_ (simultaneous motion). To change the current planning group, click the planning group drop down arrow, and choose the desired planning group.
+YuMi can be manipulated using its **left arm**, **right arm**, or **both arms** (simultaneous motion). To change the current planning group, click the planning group drop down arrow, and choose the desired planning group.
 
 
 
