@@ -71,6 +71,29 @@ YuMi should now have the required software, packages, and controller settings ne
 
 ## RobotWare Services (Position control)
 
+|          Task          |    TYPE    | Trust Level | Use Mechanical Unit Group |
+|:----------------------:|:----------:|:-----------:|:-------------------------:|
+|  ROS_MotionServer_Left | SEMISTATIC |   SysStop   |           rob_l           |
+| ROS_MotionServer_Right | SEMISTATIC |   SysStop   |           rob_r           |
+|  ROS_StateServer_Left  | SEMISTATIC |  No Safety  |           rob_l           |
+|  ROS_StateServer_Right | SEMISTATIC |  No Safety  |           rob_r           |
+
+
+
+|                     File                     |          Task          | All Tasks |
+| -------------------------------------------- |:----------------------:|:---------:|
+| HOME:/ROS/ROS_motionServer_left_gripper.mod  |  ROS_MotionServer_Left |           |
+| HOME:/ROS/ROS_motionServer_right_gripper.mod | ROS_MotionServer_Right |           |
+| HOME:/ROS/ROS_stateServer_left_gripper.mod   |  ROS_StateServer_Left  |           |
+| HOME:/ROS/ROS_stateServer_right_gripper.mod  |  ROS_StateServer_Right |           |
+| HOME:/ROS/ROS_motion_left_gripper.mod        |          ROB_L         |           |
+| HOME:/ROS/ROS_motion_right_gripper.mod       |          ROB_R         |           |
+| HOME:/ROS/HandDriver_left.sys                |          ROB_L         |           |
+| HOME:/ROS/HandDriver_right.sys               |          ROB_R         |           |
+| HOME:/ROS/ROS_common.sys                     |                        |    Yes    |
+| HOME:/ROS/ROS_messages.sys                   |                        |    Yes    |
+| HOME:/ROS/ROS_socket.sys                     |                        |    Yes    |
+
 
 
 # Other Relevant Information Regarding YuMi
