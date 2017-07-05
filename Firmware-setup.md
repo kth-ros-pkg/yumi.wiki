@@ -145,4 +145,4 @@ __Part 3__ - _Controller Tab > Controller Tools > Backup Dropdown Menu > Restore
 
 
 # Credits
-This setup guide is inspired on the one from the ETH-Zurich yumi repository.
+This setup guide is inspired on the one from the ETH-Zurich yumi repository (https://github.com/ethz-asl/yumi)
