@@ -74,3 +74,7 @@ __Part 3__ - _Controller Tab > Controller Tools > Backup Dropdown Menu > Create 
 __Part 1__ - _Controller Tab > Access Group > Request Write Access_  
 __Part 3__ - _Controller Tab > Controller Tools > Backup Dropdown Menu > Restore Backup..._
 
+
+
+## Credits
+This setup guide is inspired on the one from the ETH-Zurich yumi repository.
