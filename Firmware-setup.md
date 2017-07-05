@@ -1,4 +1,49 @@
-# Externally Guided Motion (EGM)
+# Updating YuMi Software and Firmware
+
+To make sure the steps below will work properly, you need to check that the most up to date software has been loaded onto YuMi and the Smart Gripper package has been added as well. The steps to check this is listed below.
+
+1. Turn on YuMi and wait for the home screen to come up on the FlexPendant
+2. Connect YuMi to your computer using an Ethernet cable from the XP23 Service Port
+3. Open RobotStudio 6.0 or newer
+4. Click Online, then click Add Controller
+5. In the "Remote Controller" box, type: _192.168.125.1_
+6. Click Add, controller should appear above
+7. Click the controller, then click OK
+8. Request Write Access from YuMi (more information below)
+9. Click the Grant button in the popup window on the FlexPendant screen
+
+__Part 8__ - _Controller Tab > Access Group > Request Write Access_
+
+Now your computer running RobotStudio now has access to the YuMi controller. First you will need to check which software version is installed and install the Smart Gripper add-on package if you have not done so yet. To do this, do the following.
+
+1. Go to the _Add-In_s tab found at the top of the RobotStudio window
+2. Click the _RobotWare_ button if it is not currently displaying
+3. Check which version is installed and make sure it is the newest version __*__
+4. Then click the _RobotWare Add-Ins_ button and find the _SmartGripper_ package
+5. If the SmartGripper package is not installed, then install it
+6. Go to the _Controller_ tab
+7. Click the _Installation Manager_ button in the _Configuration_ button group
+8. In the new window, make sure the _Network_ tab is active and double click controller in the list
+9. Click next on the bottom right of the window
+10. The RobotWare and SmartGripper need to be added in this window
+11. To add the packages, click _Add..._ and add both the RobotWare and SmartGripper packages
+12. Once this is done, all the neccessary packages have been installed then click _Next_
+13. A license should be dispalyed in the current window, click _Next_ again
+14. The following controller options need to be enabled:
+  * PC Interface (616-1) found at: _System Options > Communication > PC Interface_
+  * Multitasking (623-1) found at: _System Options > Engineering Tools > Multitasking_ __**__
+15. Once this is done, click _Next_ then _Apply_
+
+__\* Part 3__ - This repo was made based on the RobotWare version 6.03.02    
+__\*\* Part 14b__ - This option should be enabled by default since YuMi has two arms that collaborate
+
+YuMi should now have the required software, packages, and controller settings neccessary to communicate with an external computer.
+
+
+
+
+
+## Externally Guided Motion (EGM)
 
 |          Task          |    TYPE    | Trust Level | Use Mechanical Unit Group |
 |:----------------------:|:----------:|:-----------:|:-------------------------:|
@@ -24,11 +69,11 @@
 | HOME:/ROS/ROS_socket.sys                     |                        |    Yes    |
 
 
-# RobotWare Services (Position control)
+## RobotWare Services (Position control)
 
 
 
-## Other Relevant Information Regarding YuMi
+# Other Relevant Information Regarding YuMi
 
 **_Enabling Motors_**
 Occasionlly when YuMi is started up, the motors will be set to an off state. To turn the motors on, click the quick access menu button located at the bottom left of the TouchPendant screen. This will open a sidebar on the right of the screen. Click the top-most button (looks likean outlined YuMi) to pull up the _Operator Panel_. Under the text _Motor On/Off_, click the on _On_ button to turn the motors on. From this menu, the operator modecan be changed between automatic and manual mode as described in the section below.
@@ -76,5 +121,5 @@ __Part 3__ - _Controller Tab > Controller Tools > Backup Dropdown Menu > Restore
 
 
 
-## Credits
+# Credits
 This setup guide is inspired on the one from the ETH-Zurich yumi repository.
