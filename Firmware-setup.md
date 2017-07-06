@@ -1,3 +1,14 @@
+# Index
+* [Updating YuMi Software and Firmware](https://github.com/kth-ros-pkg/yumi/wiki/Firmware-setup#updating-yumi-software-and-firmware)
+* [Manual firmware setup](https://github.com/kth-ros-pkg/yumi/wiki/Firmware-setup#updating-yumi/wifi/Firmware-setup#manual-firmware-setup)
+  * [How to add tasks to the YuMi controller](https://github.com/kth-ros-pkg/yumi/wiki/Firmware-setup#how-to-add-tasks-to-the-yumi-controller)
+  * [How to add modules to tasks](https://github.com/kth-ros-pkg/yumi/wiki/Firmware-setup#how-to-add-modules-to-tasks)
+  * [Movement interfaces](https://github.com/kth-ros-pkg/yumi/wiki/Firmware-setup#movement-interfaces) 
+    * Externally Guided Motion (EGM) - Velocity control of joints
+    * Robot Web Services (RWS) - Position control of joints
+  * [Other Relevant Information](https://github.com/kth-ros-pkg/yumi/wiki/Firmware-setup#other-relevant-information)
+  * [Credits](https://github.com/kth-ros-pkg/yumi/wiki/Firmware-setup#credits)
+
 # Updating YuMi Software and Firmware
 
 To make sure the steps below will work properly, you need to check that the most up to date software has been loaded onto YuMi and the Smart Gripper package has been added as well. The steps to check this is listed below.
@@ -40,13 +51,13 @@ __\*\* Part 14b__ - This option should be enabled by default since YuMi has two 
 YuMi should now have the required software, packages, and controller settings neccessary to communicate with an external computer.
 
 
-# Movement interfaces
+# Manual firmware setup
 
 ## How to add tasks to the YuMi controller
 
 ## How to add modules to tasks
 
-## Firmware for each movement interface 
+## Movement interfaces 
 
 ### Externally Guided Motion (EGM) - Velocity control of joints
 
