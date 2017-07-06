@@ -137,7 +137,7 @@ After creating the tasks shown in the table above, restart the YuMi via the Flex
 | EGM/TCameraMain.mod                          |  T_CAMERA         |
 
 
-# Other Relevant Information Regarding YuMi
+# Other Relevant Information
 
 **_Enabling Motors_**
 
