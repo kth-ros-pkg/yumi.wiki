@@ -47,11 +47,13 @@ YuMi should now have the required software, packages, and controller settings ne
 
 |          Task          |    TYPE    | Trust Level | Use Mechanical Unit Group |
 |:----------------------:|:----------:|:-----------:|:-------------------------:|
-|  ROS_MotionServer_Left | SEMISTATIC |   SysStop   |           rob_l           |
-| ROS_MotionServer_Right | SEMISTATIC |   SysStop   |           rob_r           |
-|  ROS_StateServer_Left  | SEMISTATIC |  No Safety  |           rob_l           |
-|  ROS_StateServer_Right | SEMISTATIC |  No Safety  |           rob_r           |
-
+|  T_ROB_L               | NORMAL     |   SysFail   |           rob_l           |
+|  T_ROB_R               | NORMAL     |   SysFail   |           rob_r           |
+|  T_GRIP_State          | NORMAL     |   SysFail   |                           |
+|  T_GRIP_Motion         | NORMAL     |   SysFail   |                           |
+|  T_GRIP_Motion_L       | NORMAL     |   SysFail   |                           |
+|  T_GRIP_Motion_R       | NORMAL     |   SysFail   |                           |
+|  T_CAMERA              | NORMAL     |   SysFail   |                           |
 
 
 |                     File                     |          Task          | All Tasks |
