@@ -46,7 +46,8 @@ YuMi should now have the required software, packages, and controller settings ne
 
 ## How to add modules to tasks
 
-## How to setup the scripts for each movement interface 
+## How to set up the firmware for each movement interface 
+
 ### Externally Guided Motion (EGM) - Velocity control of joints
 
 For setting up the EGM interface, you need to create the following set of tasks:
