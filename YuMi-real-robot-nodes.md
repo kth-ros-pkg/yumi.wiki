@@ -1,6 +1,5 @@
 # Preliminaries
-To run the RAPID modules loaded into YuMi, the following steps must be followed:
-
+To run the RAPID modules loaded into YuMi, follow these steps:
 
 # Real robot node
 
