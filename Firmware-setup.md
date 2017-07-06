@@ -40,10 +40,16 @@ __\*\* Part 14b__ - This option should be enabled by default since YuMi has two 
 YuMi should now have the required software, packages, and controller settings neccessary to communicate with an external computer.
 
 
+# Movement interfaces
 
+## How to add tasks to the YuMi controller
 
+## How to add modules to tasks
 
-## Externally Guided Motion (EGM)
+## How to setup the scripts for each movement interface 
+### Externally Guided Motion (EGM) - Velocity control of joints
+
+For setting up the EGM interface, you need to create the following set of tasks:
 
 |          Task          |    TYPE    | Trust Level | Use Mechanical Unit Group |
 |:----------------------:|:----------:|:-----------:|:-------------------------:|
@@ -55,6 +61,8 @@ YuMi should now have the required software, packages, and controller settings ne
 |  T_GRIP_Motion_R       | NORMAL     |   SysFail   |                           |
 |  T_CAMERA              | NORMAL     |   SysFail   |                           |
 
+
+After creating the tasks shown in the table above, restart the YuMi via the FlexPendant. When it finishes restarting, open RobotStudio, and add the following scripts (all of them located at yumi_hw/rapid/) to each of the tasks specified:
 
 |                     File                     |          Tasks         |          
 | -------------------------------------------- |:----------------------:|
@@ -73,7 +81,9 @@ YuMi should now have the required software, packages, and controller settings ne
 | Grippers/HandDriver_right.sys                |  T_GRIP_Motion_R       |
 | EGM/TCameraMain.mod                          |  T_CAMERA         |
 
-## RobotWare Services (Position control)
+### RobotWare Services (RWS) - Position control of joints
+
+For setting up the EGM interface, you need to create the following set of tasks:
 
 |          Task          |    TYPE    | Trust Level | Use Mechanical Unit Group |
 |:----------------------:|:----------:|:-----------:|:-------------------------:|
@@ -90,6 +100,7 @@ YuMi should now have the required software, packages, and controller settings ne
 |  T_CAMERA              | NORMAL     |   SysFail   |                           |
 
 
+After creating the tasks shown in the table above, restart the YuMi via the FlexPendant. When it finishes restarting, open RobotStudio, and add the following scripts (all of them located at yumi_hw/rapid/) to each of the tasks specified:
 
 |                     File                     |          Tasks         |          
 | -------------------------------------------- |:----------------------:|
