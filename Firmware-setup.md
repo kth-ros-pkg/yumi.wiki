@@ -56,19 +56,22 @@ YuMi should now have the required software, packages, and controller settings ne
 |  T_CAMERA              | NORMAL     |   SysFail   |                           |
 
 
-|                     File                     |          Task          | All Tasks |
-| -------------------------------------------- |:----------------------:|:---------:|
-| HOME:/ROS/ROS_motionServer_left_gripper.mod  |  ROS_MotionServer_Left |           |
-| HOME:/ROS/ROS_motionServer_right_gripper.mod | ROS_MotionServer_Right |           |
-| HOME:/ROS/ROS_stateServer_left_gripper.mod   |  ROS_StateServer_Left  |           |
-| HOME:/ROS/ROS_stateServer_right_gripper.mod  |  ROS_StateServer_Right |           |
-| HOME:/ROS/ROS_motion_left_gripper.mod        |          ROB_L         |           |
-| HOME:/ROS/ROS_motion_right_gripper.mod       |          ROB_R         |           |
-| HOME:/ROS/HandDriver_left.sys                |          ROB_L         |           |
-| HOME:/ROS/HandDriver_right.sys               |          ROB_R         |           |
-| HOME:/ROS/ROS_common.sys                     |                        |    Yes    |
-| HOME:/ROS/ROS_messages.sys                   |                        |    Yes    |
-| HOME:/ROS/ROS_socket.sys                     |                        |    Yes    |
+|                     File                     |          Tasks         |          
+| -------------------------------------------- |:----------------------:|
+| EGM/TRobEGM.mod                              |  T_ROB_L, T_ROB_R |
+| EGM/TRobMain.mod                             |  T_ROB_L, T_ROB_R |
+| EGM/TRobSynchronization.sys                  |  T_ROB_L, T_ROB_R |
+| EGM/TRobSG.sys                               |  T_ROB_L, T_ROB_R |
+| EGM/TCameraMain.mod                          |  T_CAMERA         |
+| EGM/ROS_common.sys                           |  T_GRIP_State, T_GRIP_Motion, T_GRIP_Motion_L, T_GRIP_Motion_R |
+| EGM/ROS_messages.sys                         |  T_GRIP_State, T_GRIP_Motion, T_GRIP_Motion_L, T_GRIP_Motion_R |
+| EGM/ROS_socket.sys                           |  T_GRIP_State, T_GRIP_Motion, T_GRIP_Motion_L, T_GRIP_Motion_R |
+| Grippers/Gripper_motionServer.mod            |  T_GRIP_Motion         |
+| Grippers/Gripper_stateServer.mod             |  T_GRIP_State          |
+| Grippers/GripperMotion_left.mod              |  T_GRIP_Motion_L       |
+| Grippers/HandDriver_left.sys                 |  T_GRIP_Motion_L       |
+| Grippers/GripperMotion_right.mod             |  T_GRIP_Motion_R       |
+| Grippers/HandDriver_right.sys                |  T_GRIP_Motion_R       |
 
 
 ## RobotWare Services (Position control)
