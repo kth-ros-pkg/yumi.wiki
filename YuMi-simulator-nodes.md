@@ -1,19 +1,22 @@
 # Gazebo
 
-### If you want to do trajectory control of the joints, and effort control of the grippers:
+## Position trajectory control of joints
 
 ```
 roslaunch yumi_launch yumi_gazebo_traj_pos_control.launch
 ```
 
-or
+## Velocity trajectory control of joints
 
 ```
 roslaunch yumi_launch yumi_gazebo_traj_vel_control.launch
 ```
 
-### If you want to do velocity control of the joints, and effort control of the grippers:
+## Direct velocity control of joints
 
 ```
 roslaunch yumi_launch yumi_gazebo_vel_control.launch
 ```
+
+
+** Note **: In all cases an effort controller for the grippers will be loaded. It must be noted, however, that the real robot grippers do not allow such type of fine-grained control yet.
