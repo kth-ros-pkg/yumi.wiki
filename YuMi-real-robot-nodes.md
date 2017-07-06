@@ -37,7 +37,7 @@ roslaunch yumi_launch yumi_vel_control.launch
 
 # Grippers control
 
-Currently, YuMi only allows very simple gripper control, such that they can only perform two actions: open (grasp) or close (release).
+Currently, YuMi only allows very simple control of the grippers, such that they can only perform two actions: open (grasp) or close (release).
 
 
 ## ROS service interface
