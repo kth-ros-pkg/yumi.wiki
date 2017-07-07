@@ -1,7 +1,7 @@
 # Manuals
 * ABB YuMi
   * [Overview](https://github.com/YoshuaNava/rplfloor7_manuals/blob/master/ABB%20YuMi/IRB14000ExternalVersionFinal.pdf)
-  * [Infographic](https://github.com/YoshuaNava/rplfloor7_manuals/blob/master/ABB%20YuMi/InfografikYuMi.pdf)(https://github.com/YoshuaNava/rplfloor7_manuals/blob/master/ABB%20YuMi/IRB14000ExternalVersionFinal.pdf)
+  * [Infographic](https://github.com/YoshuaNava/rplfloor7_manuals/blob/master/ABB%20YuMi/InfografikYuMi.pdf)
   * [Datasheet](https://github.com/YoshuaNava/rplfloor7_manuals/blob/master/ABB%20YuMi/ROBO0317_Yumi_print.pdf)
   * [Product specification - IRB14000](https://github.com/YoshuaNava/rplfloor7_manuals/blob/master/ABB%20YuMi/Product%20specification%20-%20IRB14000.pdf)
   * [Release notes - RobotStudio Online YuMi](https://github.com/YoshuaNava/rplfloor7_manuals/blob/master/ABB%20YuMi/ReleaseNotesRobotStudioOnlineYuMi%202.1.pdf)
@@ -36,4 +36,4 @@
 * [Intermodalics - Pick-it robot vision for the ABB YuMi robot](https://www.youtube.com/watch?v=0_13uh4YsJM)
 * [HMPS - YuMi vs. Rubik's cube](https://www.youtube.com/watch?v=GN7RKRFtZiQ)
 * [Australis Engineering - The YuMi robot playing bartender](https://www.youtube.com/watch?v=uwXmuHd_TBQ)
-* [YuMi the Pancake-Robot](https://www.youtube.com/watch?v=U7XL9_0dSJs)
+* [DanRobotics A/S - YuMi the Pancake-Robot](https://www.youtube.com/watch?v=U7XL9_0dSJs)
