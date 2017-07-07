@@ -42,12 +42,12 @@ roslaunch yumi_launch yumi_vel_control.launch
 
 # Grippers control
 
-Currently, YuMi only allows very simple control of the grippers, such that they can only perform two actions: open (grasp) or close (release).
+Currently, YuMi only allows very simple control of the grippers, through which you can make them grasp objects with an **effort in the range [-20,20].**
 
 
 ## ROS service interface
 
-### Direct service calls
+### Direct rosservice calls
 
 To **open** the left gripper:
 
@@ -74,12 +74,37 @@ rosservice call /yumi/yumi_gripper/do_grasp "gripper_id: 2"
 ```
 
 
-### Python calls
+### Python service calls
+
+To **close** the right gripper:
+
+```
+service_proxy = rospy.ServiceProxy("/yumi/yumi_gripper/do_grasp", YumiGrasp)
+resp = service_proxy(gripper_id) #gripper_id is the ID of your gripper, 1 or 2
+rospy.sleep(3)
+```
+
+To **open** the right gripper:
+
+```
+service_proxy = rospy.ServiceProxy("/yumi/yumi_gripper/release_grasp", YumiGrasp)
+resp = service_proxy(gripper_id) #gripper_id is the ID of your gripper, 1 or 2
+rospy.sleep(3)
+```
 
 ## ROS topic interface
 
+
+To send an effort command to the left gripper:
+
 ```
-rostopic pub ...
+rostopic pub /yumi/gripper_l_effort_cmd std_msgs/Float64 "data: 0.0"
+```
+
+On the other hand, to send an effort command to the right gripper:
+
+```
+rostopic pub /yumi/gripper_r_effort_cmd std_msgs/Float64 "data: 0.0"
 ```
 
 
