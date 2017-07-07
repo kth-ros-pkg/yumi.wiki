@@ -94,6 +94,7 @@ rospy.sleep(3)
 
 ## ROS topic interface
 
+### Directly publishing to each gripper topic
 
 To send an effort command to the left gripper:
 
