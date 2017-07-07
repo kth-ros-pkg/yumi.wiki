@@ -31,9 +31,9 @@
 
 
 ## Videos
-* [Örebro University - Automatic picking of building blocks with YuMi, employing HiQP](https://www.dropbox.com/s/2z4v4dn2u7w7sm0/yumi_autograsp.mp4?dl=0)
-* [Örebro University - Teleoperation for picking building blocks with YuMi, employing HiQP](https://www.dropbox.com/s/vmlgjishsw1d0v4/yumi_teleop.mp4?dl=0)
-* [Intermodalics - Pick-it robot vision for the ABB YuMi robot](https://www.youtube.com/watch?v=0_13uh4YsJM)
-* [HMPS - YuMi vs. Rubik's cube](https://www.youtube.com/watch?v=GN7RKRFtZiQ)
-* [Australis Engineering - The YuMi robot playing bartender](https://www.youtube.com/watch?v=uwXmuHd_TBQ)
-* [DanRobotics A/S - YuMi the Pancake-Robot](https://www.youtube.com/watch?v=U7XL9_0dSJs)
+* Örebro University - [Automatic picking of building blocks with YuMi, employing HiQP](https://www.dropbox.com/s/2z4v4dn2u7w7sm0/yumi_autograsp.mp4?dl=0)
+* Örebro University - [Teleoperation for picking building blocks with YuMi, employing HiQP](https://www.dropbox.com/s/vmlgjishsw1d0v4/yumi_teleop.mp4?dl=0)
+* Intermodalics - [Pick-it robot vision for the ABB YuMi robot](https://www.youtube.com/watch?v=0_13uh4YsJM)
+* HMPS - [YuMi vs. Rubik's cube](https://www.youtube.com/watch?v=GN7RKRFtZiQ)
+* Australis Engineering - [The YuMi robot playing bartender](https://www.youtube.com/watch?v=uwXmuHd_TBQ)
+* DanRobotics A/S - [YuMi the Pancake-Robot](https://www.youtube.com/watch?v=U7XL9_0dSJs)
