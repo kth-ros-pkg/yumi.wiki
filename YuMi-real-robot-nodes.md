@@ -1,6 +1,12 @@
 # Preliminaries
 To run the RAPID modules loaded into YuMi, follow these steps:
 
+# Gripper IDs
+
+* **Left gripper**: 1
+* **Right gripper**: 2
+
+
 # Real robot node
 
 Depending on the type of interface installed on YuMi you have to run a different type of node, specified below.
@@ -41,10 +47,34 @@ Currently, YuMi only allows very simple control of the grippers, such that they 
 
 ## ROS service interface
 
+### Direct service calls
+
+To **open** the left gripper:
+
 ```
-rosservice call ...
+rosservice call /yumi/yumi_gripper/release_grasp "gripper_id: 1"
 ```
 
+To **open** the right gripper:
+
+```
+rosservice call /yumi/yumi_gripper/release_grasp "gripper_id: 2"
+```
+
+To **close** the left gripper:
+
+```
+rosservice call /yumi/yumi_gripper/release_grasp "gripper_id: 1"
+```
+
+To **close** the right gripper:
+
+```
+rosservice call /yumi/yumi_gripper/release_grasp "gripper_id: 2"
+```
+
+
+### Python calls
 
 ## ROS topic interface
 
@@ -55,9 +85,15 @@ rostopic pub ...
 
 # Other relevant information
 
-## Restarting EGM or RWS nodes
+## Starting / Re-starting the ROS nodes
+Everytime you power on the YuMi, or you close the YuMi ROS nodes running on your PC, you need to run the RAPID files again (they are Normal tasks inside the IRC5 controller due to safety reasons). To do that, follow these steps:
+
+**1** Toggle the _Motors On_ on the FlexPendant by pressing the upper-right corner button that has three horizontal lines.
+**2** Toggle the _Auto_ mode on the FlexPendant by pressing the upper-right corner button that has two horizontal lines.
+**3** Move all the program pointers of the RAPID routines to main(), by pressing the upper-right corner button that has one centered horizontal line.
 
 ## Motion supervision
+For safety reasons, YuMi has the motion supervision loaded by default.
 
 ## Joint limits
 
