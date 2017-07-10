@@ -25,9 +25,16 @@ roslaunch yumi_launch yumi_gazebo_vel_control.launch
 
 **Note**: the simulation with this interface starts up in a paused state, to prevent the arms from falling due to gravity. If you want to unpause it, you have to call the service _/gazebo/unpause_physics_.
 
-An example:
+Command line example:
 ```
 rosservice call /gazebo/unpause_physics
+```
+
+
+Python example:
+```
+from std_srvs.srv import Empty
+unpause = rospy.ServiceProxy('/gazebo/unpause_physics', Empty)
 ```
 
 
