@@ -1,5 +1,5 @@
 
-Currently, YuMi only allows very simple control of the grippers, through which you can make them grasp objects with an **effort in the range [-20,20].**
+Currently, YuMi only allows very simple control of the grippers, by setting an **effort command in the range [-20, 20].**
 
 
 ## ROS service interface
