@@ -17,7 +17,7 @@ roslaunch yumi_moveit_config demo_online.launch
 
 ## Python interface
 
-For an example that describes how to use the MoveIt! Python interface:
+For an example that describes how to use the MoveIt! Python interface, check the file ```test_moveit.py``` located in the folder ```yumi/yumi_test_controllers/scripts/test_moveit.py```:
 
 ```
 rosrun yumi_test_controllers test_moveit.py
