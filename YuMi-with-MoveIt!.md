@@ -5,7 +5,7 @@ YuMi can be manipulated using its **left arm**, **right arm**, or **both arms** 
 
 
 ## Motion Planning user interface in Rviz
-To run the MoveIt! server for YuMi, first set up either the Gazebo simulator, or the connection to the real robot. (See ____ and ____)
+To run the MoveIt! server for YuMi, first set up either the Gazebo simulator, or the connection to the real robot. (See [real robot nodes](https://github.com/kth-ros-pkg/yumi/wiki/YuMi-real-robot-nodes) and [simulator nodes](https://github.com/kth-ros-pkg/yumi/wiki/YuMi-simulator-nodes))
 
 
 ```
