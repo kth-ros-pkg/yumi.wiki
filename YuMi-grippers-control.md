@@ -1,6 +1,4 @@
 
-# Grippers control
-
 Currently, YuMi only allows very simple control of the grippers, through which you can make them grasp objects with an **effort in the range [-20,20].**
 
 
