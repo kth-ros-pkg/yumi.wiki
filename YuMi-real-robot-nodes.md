@@ -19,7 +19,7 @@ This interface allows position control of the joints by means of trajectory posi
 roslaunch yumi_support robot_interface.launch
 ```
 
-Note: additional to this, the simple_message definition of industrial_core must be modified, to have a maximum number of joints equal to 10.
+**Note**: additional to this, the simple_message definition of industrial_core must be modified, to have a maximum number of joints equal to 10.
 
 
 ## EGM interface
@@ -39,76 +39,6 @@ roslaunch yumi_launch yumi_vel_control.launch
 ```
 
 
-
-# Grippers control
-
-Currently, YuMi only allows very simple control of the grippers, through which you can make them grasp objects with an **effort in the range [-20,20].**
-
-
-## ROS service interface
-
-### Direct rosservice calls
-
-To **open** the left gripper:
-
-```
-rosservice call /yumi/yumi_gripper/release_grasp "gripper_id: 1"
-```
-
-To **open** the right gripper:
-
-```
-rosservice call /yumi/yumi_gripper/release_grasp "gripper_id: 2"
-```
-
-To **close** the left gripper:
-
-```
-rosservice call /yumi/yumi_gripper/do_grasp "gripper_id: 1"
-```
-
-To **close** the right gripper:
-
-```
-rosservice call /yumi/yumi_gripper/do_grasp "gripper_id: 2"
-```
-
-
-### Python service calls
-
-To **close** the right gripper:
-
-```
-service_proxy = rospy.ServiceProxy("/yumi/yumi_gripper/do_grasp", YumiGrasp)
-resp = service_proxy(gripper_id) #gripper_id is the ID of your gripper, 1 or 2
-rospy.sleep(3)
-```
-
-To **open** the right gripper:
-
-```
-service_proxy = rospy.ServiceProxy("/yumi/yumi_gripper/release_grasp", YumiGrasp)
-resp = service_proxy(gripper_id) #gripper_id is the ID of your gripper, 1 or 2
-rospy.sleep(3)
-```
-
-## ROS topic interface
-
-### Directly publishing to each gripper topic
-
-To send an effort command to the left gripper:
-
-```
-rostopic pub /yumi/gripper_l_effort_cmd std_msgs/Float64 "data: 0.0"
-```
-
-On the other hand, to send an effort command to the right gripper:
-
-```
-rostopic pub /yumi/gripper_r_effort_cmd std_msgs/Float64 "data: 0.0"
-```
-
-
 # Other relevant information
 
 ## Starting / Re-starting the ROS nodes
@@ -119,7 +49,7 @@ Everytime you power on the YuMi, or you close the YuMi ROS nodes running on your
 **3** Move all the program pointers of the RAPID routines to main(), by pressing the upper-right corner button that has one centered horizontal line.
 
 ## Motion supervision
-For safety reasons, YuMi has the motion supervision loaded by default. Motion supervision is the name of a collection of functions for high sensitivity, model-based supervision of the robot. It contains the function for load supervision, jam supervision, and collision detection. Because the supervision is designed to be very sensitive it may trip if there are large process forces acting on the robot. (Source: [ABB Robotics](http://developercenter.robotstudio.com/BlobProxy/manuals/RapidIFDTechRefManual/doc109.html))
+For safety reasons, YuMi has a motion supervision module loaded by default. Motion supervision is the name of a collection of functions for high sensitivity, model-based supervision of the robot. It contains the function for load supervision, jam supervision, and collision detection. Because the supervision is designed to be very sensitive it may trip if there are large process forces acting on the robot. (Source: [ABB Robotics](http://developercenter.robotstudio.com/BlobProxy/manuals/RapidIFDTechRefManual/doc109.html))
 
 If motion supervision triggers, all RAPID tasks are stopped automatically, you will need to **restart** the ROS nodes for YuMi.
 
