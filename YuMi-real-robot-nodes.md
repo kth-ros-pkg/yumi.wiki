@@ -24,6 +24,8 @@ roslaunch yumi_support robot_interface.launch
 
 ## EGM interface
 
+**Important**: For using EGM, the computer that will run the ROS nodes to control YuMi needs to have the IP address ```192.168.125.50```
+
 This interface allows position or velocity control of the joints.
 
 ### Trajectory velocity controllers
