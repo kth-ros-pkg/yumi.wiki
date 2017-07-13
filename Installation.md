@@ -39,13 +39,13 @@ cd ..
 catkin_make
 echo "export YUMI_WS='$(pwd)'" >> ~/.bashrc
 echo "source $(pwd)/devel/setup.bash" >> ~/.bashrc
-bash
 ```
 
 
 # Clone the YuMi ROS packages:
 
 ```
+bash
 cd $YUMI_WS/src
 git clone https://github.com/OrebroUniversity/industrial_core.git
 sed -i '4 i add_compile_options(-std=c++11)' industrial_core/industrial_trajectory_filters/CMakeLists.txt
@@ -62,6 +62,7 @@ git checkout origin/egm_modifications
 # Build everything
 
 ```
+bash
 cd $YUMI_WS
 catkin_make -DCMAKE_BUILD_TYPE=Release
 ```
