@@ -29,7 +29,7 @@ sudo pip install --upgrade pyassimp
 ```
 
 # Create the YuMi ROS Workspace
-Run the following commands in a terminal:
+
 
 ```
 mkdir -p yumi_depends_ws/src
