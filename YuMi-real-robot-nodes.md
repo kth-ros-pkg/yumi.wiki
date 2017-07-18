@@ -1,6 +1,6 @@
 # Index
 * [Starting the RAPID scripts (IMPORTANT)](https://github.com/kth-ros-pkg/yumi/wiki/YuMi-real-robot-nodes#starting-the-rapid-scripts-important)
-* [Real robot node](https://github.com/kth-ros-pkg/yumi/wiki/YuMi-real-robot-nodes#real-robot-node)
+* [Real robot nodes](https://github.com/kth-ros-pkg/yumi/wiki/YuMi-real-robot-nodes#real-robot-nodes)
   * [RWS interface](https://github.com/kth-ros-pkg/yumi/wiki/YuMi-real-robot-nodes#rws-interface)
   * [EGM interface](https://github.com/kth-ros-pkg/yumi/wiki/YuMi-real-robot-nodes#egm-interface)
     * [Trajectory velocity controllers](https://github.com/kth-ros-pkg/yumi/wiki/YuMi-real-robot-nodes#trajectory-velocity-controllers)
@@ -23,7 +23,7 @@ Everytime you power on the YuMi, or you close the YuMi ROS nodes running on your
 
 You should see and hear the grippers performing three movements: a full opening, a full closing, and then opening again up to 10cm. This is the **grippers calibration sequence**, and it is advisable to wait for it to finish before running the YuMi ROS nodes.
 
-## Real robot node
+## Real robot nodes
 
 Depending on the type of interface installed on YuMi you have to run a different type of node, specified below.
 
