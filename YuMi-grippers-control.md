@@ -1,3 +1,10 @@
+# Index
+* [Important note on grippers control](https://github.com/kth-ros-pkg/yumi/wiki/YuMi-grippers-control/_edit#important-note-on-grippers-control)
+* [ROS service interface](https://github.com/kth-ros-pkg/yumi/wiki/YuMi-grippers-control#ros-service-interface)
+* [ROS topic interface](https://github.com/kth-ros-pkg/yumi/wiki/YuMi-grippers-control#ros-topic-interface)
+
+
+## Important note on grippers control
 
 Currently, YuMi only allows very simple control of the grippers, by setting an **effort command in the range [-20, 20].**
 
