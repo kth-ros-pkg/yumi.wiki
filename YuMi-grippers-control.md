@@ -11,6 +11,12 @@ Currently, YuMi only allows very simple control of the grippers, by setting an *
 
 ## ROS service interface
 
+For the ROS service interface the YuMi grippers have been assigned the following IDs:
+
+* **Left gripper**: 1
+* **Right gripper**: 2
+
+
 ### Direct rosservice calls
 
 To **open** the left gripper:
