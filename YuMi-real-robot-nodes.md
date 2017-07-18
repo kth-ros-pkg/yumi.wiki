@@ -1,5 +1,5 @@
 # Index
-* [Starting the RAPID scripts (IMPORTANT)](https://github.com/kth-ros-pkg/yumi/wiki/YuMi-real-robot-nodes/_edit#starting-the-rapid-scripts-important)
+* [Starting the RAPID scripts (IMPORTANT)](https://github.com/kth-ros-pkg/yumi/wiki/YuMi-real-robot-nodes#starting-the-rapid-scripts-important)
 * [Real robot node](https://github.com/kth-ros-pkg/yumi/wiki/YuMi-real-robot-nodes#real-robot-node)
   * [RWS interface](https://github.com/kth-ros-pkg/yumi/wiki/YuMi-real-robot-nodes#rws-interface)
   * [EGM interface](https://github.com/kth-ros-pkg/yumi/wiki/YuMi-real-robot-nodes#egm-interface)
@@ -60,7 +60,7 @@ roslaunch yumi_launch yumi_vel_control.launch
 ## Other relevant information
 
 ### Re-starting the ROS nodes
-Everytime you power on the YuMi, or you close the YuMi ROS nodes running on your PC, you need to run the RAPID files again (they are Normal tasks inside the IRC5 controller due to safety reasons). To do this, follow the steps described in [Starting the RAPID scripts](https://github.com/kth-ros-pkg/yumi/wiki/YuMi-real-robot-nodes/_edit#starting-the-rapid-scripts-important)
+Everytime you power on the YuMi, or you close the YuMi ROS nodes running on your PC, you need to run the RAPID files again (they are Normal tasks inside the IRC5 controller due to safety reasons). To do this, follow the steps described in [Starting the RAPID scripts](https://github.com/kth-ros-pkg/yumi/wiki/YuMi-real-robot-nodes#starting-the-rapid-scripts-important)
 
 ### Motion supervision
 For safety reasons, YuMi has a motion supervision module loaded by default. Motion supervision is the name of a collection of functions for high sensitivity, model-based supervision of the robot. It contains the function for load supervision, jam supervision, and collision detection. Because the supervision is designed to be very sensitive it may trip if there are large process forces acting on the robot. (Source: [ABB Robotics](http://developercenter.robotstudio.com/BlobProxy/manuals/RapidIFDTechRefManual/doc109.html))
