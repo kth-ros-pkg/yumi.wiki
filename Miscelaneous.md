@@ -1,3 +1,8 @@
+# Index
+* [How to export YuMi's URDF from the xacro files](https://github.com/kth-ros-pkg/yumi/wiki/Miscelaneous#how-to-export-yumis-urdf-from-the-xacro-files)
+* [How to obtain a tree representation of YuMi kinematic chain](https://github.com/kth-ros-pkg/yumi/wiki/Miscelaneous#how-to-obtain-a-tree-representation-of-yumi-kinematic-chain)
+
+
 # How to export YuMi's URDF from the xacro files
 
 ## First method
@@ -17,7 +22,7 @@ rosrun xacro xacro yumi.urdf.xacro arms_interface:=VelocityJointInterface grippe
 ```
 
 
-# How to obtain a tree representation of YuMi kinematic chain:
+# How to obtain a tree representation of YuMi kinematic chain
 
 Go to the location of the YuMi URDF file you obtained before, and run this command:
 
