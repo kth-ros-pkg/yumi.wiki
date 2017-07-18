@@ -1,3 +1,11 @@
+# Index
+
+* [Dependencies](https://github.com/kth-ros-pkg/yumi/wiki/Installation#dependencies)
+* [Create the YuMi ROS Workspace](https://github.com/kth-ros-pkg/yumi/wiki/Installation#create-the-yumi-ros-workspace)
+* [Clone the YuMi ROS packages](https://github.com/kth-ros-pkg/yumi/wiki/Installation#clone-the-yumi-ros-packages)
+* [Build everything](https://github.com/kth-ros-pkg/yumi/wiki/Installation#build-everything)
+* [Checkout recent changes in the yumi package](https://github.com/kth-ros-pkg/yumi/wiki/Installation#checkout-recent-changes-in-the-yumi-package)
+
 # Dependencies
 
 We have tested this package with **Ubuntu 16.04 64 bits and ROS Kinetic Kame**.
@@ -42,7 +50,7 @@ echo "source $(pwd)/devel/setup.bash" >> ~/.bashrc
 ```
 
 
-# Clone the YuMi ROS packages:
+# Clone the YuMi ROS packages
 
 ```
 bash
@@ -69,7 +77,7 @@ catkin_make -DCMAKE_BUILD_TYPE=Release
 
 
 
-# Checkout recent changes in the yumi package:
+# Checkout recent changes in the yumi package
 
 **Warning**: this will erase any changes you have made to the original yumi package. Hence, save any changes made to the repo before running the commands shown below.
 
