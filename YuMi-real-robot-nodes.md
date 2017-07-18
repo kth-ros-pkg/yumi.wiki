@@ -1,17 +1,33 @@
-# Preliminaries
-To run the RAPID modules loaded into YuMi, follow these steps:
+# Index
+* [Starting the RAPID scripts (IMPORTANT)](https://github.com/kth-ros-pkg/yumi/wiki/YuMi-real-robot-nodes/_edit#starting-the-rapid-scripts-important)
+* [Real robot node](https://github.com/kth-ros-pkg/yumi/wiki/YuMi-real-robot-nodes#real-robot-node)
+  * [RWS interface](https://github.com/kth-ros-pkg/yumi/wiki/YuMi-real-robot-nodes#rws-interface)
+  * [EGM interface](https://github.com/kth-ros-pkg/yumi/wiki/YuMi-real-robot-nodes#egm-interface)
+    * [Trajectory velocity controllers](https://github.com/kth-ros-pkg/yumi/wiki/YuMi-real-robot-nodes#trajectory-velocity-controllers)
+    * [Pure velocity controllers](https://github.com/kth-ros-pkg/yumi/wiki/YuMi-real-robot-nodes#pure-velocity-controllers)
+* [Other relevant information](https://github.com/kth-ros-pkg/yumi/wiki/YuMi-real-robot-nodes#other-relevant-information)
+  * [Re-starting the ROS nodes](https://github.com/kth-ros-pkg/yumi/wiki/YuMi-real-robot-nodes#re-starting-the-ros-nodes)
+  * [Motion supervision](https://github.com/kth-ros-pkg/yumi/wiki/YuMi-real-robot-nodes#motion-supervision)
+  * [Joint limits](https://github.com/kth-ros-pkg/yumi/wiki/YuMi-real-robot-nodes#joint-limits)
+  * [KDL support](https://github.com/kth-ros-pkg/yumi/wiki/YuMi-real-robot-nodes#kdl-support)
+  * [EGM diagnostic tools](https://github.com/kth-ros-pkg/yumi/wiki/YuMi-real-robot-nodes#egm-diagnostic-tools)
 
-# Gripper IDs
+## Starting the RAPID scripts (IMPORTANT)
+Everytime you power on the YuMi, or you close the YuMi ROS nodes running on your PC, you need to run the RAPID scripts again (they are Normal tasks inside the IRC5 controller due to safety reasons). To do that, follow these steps:
 
-* **Left gripper**: 1
-* **Right gripper**: 2
+1. Toggle the _Motors On_ on the FlexPendant by pressing the upper-right corner button that has three horizontal lines.
 
+2. Toggle the _Auto_ mode on the FlexPendant by pressing the upper-right corner button that has two horizontal lines.
 
-# Real robot node
+3. Move all the program pointers of the RAPID routines to main(), by pressing the upper-right corner button that has one centered horizontal line.
+
+You should see and hear the grippers performing three movements: a full opening, a full closing, and then opening again up to 10cm. This is the **grippers calibration sequence**, and it is advisable to wait for it to finish before running the YuMi ROS nodes.
+
+## Real robot node
 
 Depending on the type of interface installed on YuMi you have to run a different type of node, specified below.
 
-## RWS interface
+### RWS interface
 
 This interface allows position control of the joints by means of trajectory position controllers.
 
@@ -22,46 +38,42 @@ roslaunch yumi_support robot_interface.launch
 **Note**: additional to this, the simple_message definition of industrial_core must be modified, to have a maximum number of joints equal to 10.
 
 
-## EGM interface
+### EGM interface
 
 **Important**: For using EGM, the computer that will run the ROS nodes to control YuMi needs to have the IP address ```192.168.125.50```
 
 This interface allows position or velocity control of the joints.
 
-### Trajectory velocity controllers
+#### Trajectory velocity controllers
 ```
 roslaunch yumi_launch yumi_traj_vel_control.launch
 ```
 
 
 
-### Pure velocity controllers
+#### Pure velocity controllers
 ```
 roslaunch yumi_launch yumi_vel_control.launch
 ```
 
 
-# Other relevant information
+## Other relevant information
 
-## Starting / Re-starting the ROS nodes
-Everytime you power on the YuMi, or you close the YuMi ROS nodes running on your PC, you need to run the RAPID files again (they are Normal tasks inside the IRC5 controller due to safety reasons). To do that, follow these steps:
+### Re-starting the ROS nodes
+Everytime you power on the YuMi, or you close the YuMi ROS nodes running on your PC, you need to run the RAPID files again (they are Normal tasks inside the IRC5 controller due to safety reasons). To do this, follow the steps described in [Starting the RAPID scripts](https://github.com/kth-ros-pkg/yumi/wiki/YuMi-real-robot-nodes/_edit#starting-the-rapid-scripts-important)
 
-**1** Toggle the _Motors On_ on the FlexPendant by pressing the upper-right corner button that has three horizontal lines.
-**2** Toggle the _Auto_ mode on the FlexPendant by pressing the upper-right corner button that has two horizontal lines.
-**3** Move all the program pointers of the RAPID routines to main(), by pressing the upper-right corner button that has one centered horizontal line.
-
-## Motion supervision
+### Motion supervision
 For safety reasons, YuMi has a motion supervision module loaded by default. Motion supervision is the name of a collection of functions for high sensitivity, model-based supervision of the robot. It contains the function for load supervision, jam supervision, and collision detection. Because the supervision is designed to be very sensitive it may trip if there are large process forces acting on the robot. (Source: [ABB Robotics](http://developercenter.robotstudio.com/BlobProxy/manuals/RapidIFDTechRefManual/doc109.html))
 
 If motion supervision triggers, all RAPID tasks are stopped automatically, you will need to **restart** the ROS nodes for YuMi.
 
-## Joint limits
+### Joint limits
 While controlling the YuMi arms you have to be aware of the joint limits (see the YuMi [URDF](https://github.com/kth-ros-pkg/yumi/blob/egm_modifications/yumi_description/urdf/yumi.xacro) or [Datasheet](https://github.com/YoshuaNava/rplfloor7_manuals/blob/master/ABB%20YuMi/ROBO0317_Yumi_print.pdf)). If you get really close to their values, motion supervision will be triggered, and all rapid tasks will be stopped. Most of the time you will need to turn the motors off, release [the joint brakes](https://raw.githubusercontent.com/YoshuaNava/rplfloor7_manuals/master/Misc/Images/ABB%20YuMi%20joint%20brakes.jpeg), and re-position the joints in such a way that they are far from their limits
 
 
-## KDL support
+### KDL support
 
-## EGM diagnostic tools
+### EGM diagnostic tools
 If you want to gather information about EGM performance, you can do so by subscribing to the following topics:
 
 ```
