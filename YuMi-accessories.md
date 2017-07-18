@@ -1,6 +1,6 @@
 # Basic YuMi tools and accessories
 
-A number of accessories has been added to the URDF files, so that they can be visualized in Rviz, and used in the real robot. They are:
+A number of accessories has been added to the URDF files. This means that they can be visualized in Rviz, used in simulations, and represent their real counterparts. These accessories are:
 
 
 | Keyword       | Accesories           |
