@@ -1,4 +1,4 @@
-# Basic YuMi tools and accessories
+## Basic YuMi tools and accessories
 
 A number of accessories has been added to the URDF files. This means that they can be visualized in Rviz, used in simulations, and represent their real counterparts. These accessories are:
 
@@ -19,7 +19,7 @@ roslaunch yumi_launch yumi_gazebo_traj_vel_control.launch yumi_setup:=FACT
 ```
 
 
-# Mobile base
+## Mobile base
 
 
 If you want to use the **Clearpath Ridgeback** mobile base with YuMi, there is a separate ROS package ([ridgeback_yumi](https://github.com/YoshuaNava/ridgeback_yumi)) that has been developed for that.
