@@ -5,8 +5,10 @@ A number of accessories has been added to the URDF files. This means that they c
 
 | Keyword       | Accesories           |
 | ------------- |:-------------:|
-| FACT      | Pedestal, Kinect V2, Kinect base |
+| default      | None |
 | AUTOMED      | Pedestal |
+| FACT      | Pedestal, Kinect V2, Kinect base |
+
 
 
 If you want to use them, just add the command ```yumi_setup:=<keyword>``` at the moment of starting the simulator or EGM control nodes.
