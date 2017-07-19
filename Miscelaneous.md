@@ -11,7 +11,7 @@ Run the following commands in a terminal:
 
 ```
 cd $YUMI_WS/src/yumi/yumi_description/urdf/
-rosrun xacro xacro yumi.urdf.xacro arms_interface:=VelocityJointInterface grippers_interface:=EffortJoinInterface -o yumi_full.urdf
+rosrun xacro xacro yumi.urdf.xacro arms_interface:=VelocityJointInterface grippers_interface:=EffortJoinInterface yumi_setup:=default -o yumi.urdf
 ```
 
 
@@ -19,7 +19,7 @@ rosrun xacro xacro yumi.urdf.xacro arms_interface:=VelocityJointInterface grippe
 Run any of the launch files of yumi_launch. Then, in another terminal run 
 
 ```
-rosrun urdfdom_py display_urdf > yumi_full.urdf
+rosrun urdfdom_py display_urdf > yumi.urdf
 ```
 
 
@@ -29,7 +29,7 @@ rosrun urdfdom_py display_urdf > yumi_full.urdf
 Go to the location of the YuMi URDF file you obtained before, and run this command:
 
 ```
-urdf_to_graphiz yumi_full.urdf
+urdf_to_graphiz yumi.urdf
 ```
 
 A file called "yumi.pdf" should be created after that. It contains the kinematic chain of YuMi.
