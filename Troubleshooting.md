@@ -1,0 +1,22 @@
+### System failure
+It can happen that when you try to power off YuMi there is a writing error, such that the current state of the tasks and motion is not saved properly. This can lead to a system failure state when you power on the robot. To solve this, follow these steps:
+1. Install ABB RobotStudio in a PC with Microsoft Windows.
+2. Connect your YuMi robot to the PC with RobotStudio.
+3. Open ABB RobotStudio and choose the "Controller" tab.
+4. Click on Add controller, and enter the IP address of YuMi (by default it is ```192.168.125.1```
+5. Once YuMi has been detected, ask for write permission, which should be granted using the FlexPendant.
+6. Perform a B-restart from ABB RobotStudio.
+
+The system should restart in a normal state (no failure), without any RAPID tasks loaded. To load again the RAPID tasks follow the instructions in [Firmware], or, if you have one of RPL YuMi's (500577, 500693 or 500694), proceed to restore the respective [firmware backup].
+
+
+### Re-starting the ROS nodes
+Everytime you power on the YuMi, or you close the YuMi ROS nodes running on your PC, you need to run the RAPID files again (they are Normal tasks inside the IRC5 controller due to safety reasons). To do this, follow the steps described in [Starting the RAPID scripts](https://github.com/kth-ros-pkg/yumi/wiki/YuMi-real-robot-nodes#starting-the-rapid-scripts-important)
+
+### Motion supervision
+For safety reasons, YuMi has a motion supervision module loaded by default. Motion supervision is the name of a collection of functions for high sensitivity, model-based supervision of the robot. It contains the function for load supervision, jam supervision, and collision detection. Because the supervision is designed to be very sensitive it may trip if there are large process forces acting on the robot. (Source: [ABB Robotics](http://developercenter.robotstudio.com/BlobProxy/manuals/RapidIFDTechRefManual/doc109.html))
+
+If motion supervision triggers, all RAPID tasks are stopped automatically, you will need to **restart** the ROS nodes for YuMi.
+
+### Joint limits
+While controlling the YuMi arms you have to be aware of the joint limits (see the YuMi [URDF](https://github.com/kth-ros-pkg/yumi/blob/egm_modifications/yumi_description/urdf/yumi.xacro) or [Datasheet](https://github.com/YoshuaNava/rplfloor7_manuals/blob/master/ABB%20YuMi/ROBO0317_Yumi_print.pdf)). If you get really close to their values, motion supervision will be triggered, and all rapid tasks will be stopped. Most of the time you will need to turn the motors off, release [the joint brakes](https://raw.githubusercontent.com/YoshuaNava/rplfloor7_manuals/master/Misc/Images/ABB%20YuMi%20joint%20brakes.jpeg), and re-position the joints in such a way that they are far from their limits
