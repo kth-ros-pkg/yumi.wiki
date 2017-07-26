@@ -3,7 +3,7 @@ It can happen that when you try to power off YuMi there is a writing error, such
 1. Install ABB RobotStudio in a PC with Microsoft Windows.
 2. Connect your YuMi robot to the PC with RobotStudio.
 3. Open ABB RobotStudio and choose the "Controller" tab.
-4. Click on Add controller, and enter the IP address of YuMi (by default it is ```192.168.125.1```
+4. Click on Add controller, and enter the IP address of YuMi (by default ```192.168.125.1```)
 5. Once YuMi has been detected, ask for write permission, which should be granted using the FlexPendant.
 6. Perform a B-restart from ABB RobotStudio.
 
