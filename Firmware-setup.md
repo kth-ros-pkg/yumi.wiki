@@ -82,9 +82,9 @@ After creating the tasks shown in the table above, restart the YuMi via the Flex
 | EGM/TRobMain.mod                             |  T_ROB_L, T_ROB_R |
 | EGM/TRobSynchronization.sys                  |  T_ROB_L, T_ROB_R |
 | EGM/TRobSG.sys                               |  T_ROB_L, T_ROB_R |
-| ROS_control/ROS_common.sys                           |  T_GRIP_State, T_GRIP_Motion, T_GRIP_Motion_L, T_GRIP_Motion_R |
-| ROS_control/ROS_messages.sys                         |  T_GRIP_State, T_GRIP_Motion, T_GRIP_Motion_L, T_GRIP_Motion_R |
-| ROS_control/ROS_socket.sys                           |  T_GRIP_State, T_GRIP_Motion, T_GRIP_Motion_L, T_GRIP_Motion_R |
+| RWS/ROS_common.sys                           |  T_GRIP_State, T_GRIP_Motion, T_GRIP_Motion_L, T_GRIP_Motion_R |
+| RWS/ROS_messages.sys                         |  T_GRIP_State, T_GRIP_Motion, T_GRIP_Motion_L, T_GRIP_Motion_R |
+| RWS/ROS_socket.sys                           |  T_GRIP_State, T_GRIP_Motion, T_GRIP_Motion_L, T_GRIP_Motion_R |
 | Grippers/Gripper_motionServer.mod            |  T_GRIP_Motion         |
 | Grippers/Gripper_stateServer.mod             |  T_GRIP_State          |
 | Grippers/GripperMotion_left.mod              |  T_GRIP_Motion_L       |
