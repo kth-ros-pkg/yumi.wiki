@@ -33,3 +33,12 @@ urdf_to_graphiz yumi.urdf
 ```
 
 A file called "yumi.pdf" should be created after that. It contains the kinematic chain of YuMi.
+
+
+## How to visualize YuMi kinematic chain (published under /tf and /tf_static)
+
+Run the following command:
+
+```
+rosrun rqt_tf_tree rqt_tf_tree
+```
