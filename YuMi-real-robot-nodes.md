@@ -35,7 +35,7 @@ This interface allows position control of the joints by means of trajectory posi
 roslaunch yumi_support robot_interface.launch
 ```
 
-**Note**: additional to this, the simple_message definition of industrial_core must be modified, to have a maximum number of joints equal to 10.
+**Note**: additional to this, the parameters ```MAX_NUM_JOINTS``` of industrial_core/include/simple_message/joint_data.h must have a value of 10.
 
 
 ### EGM interface
@@ -55,6 +55,9 @@ roslaunch yumi_launch yumi_traj_vel_control.launch
 ```
 roslaunch yumi_launch yumi_vel_control.launch
 ```
+
+
+**Note**: additional to this, the parameters ```MAX_NUM_JOINTS``` of industrial_core/include/simple_message/joint_data.h must have a value of 20. This is already done if you clone the OrebroUniversity fork of industrial_core.
 
 
 ## Other relevant information
