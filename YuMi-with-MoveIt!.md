@@ -1,5 +1,5 @@
 ## Preliminaries
-Depending on the control interface that you use for the physical robot, you may need to comment/uncomment some blocks of code in the file ```yumi_moveit_config/config/controllers.yaml```. See the following table for more information:
+Depending on the control interface that you use for the physical robot, you may need to uncomment some blocks of code in the file ```yumi_moveit_config/config/controllers.yaml```, and **comment all the others**. See the following table for more information:
 
 | Keyword       | Uncomment (block name)    |
 | ------------- | ------------------------- |
