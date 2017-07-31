@@ -1,13 +1,18 @@
-## Preliminaries
-Depending on the control interface that you use for the physical robot, you may need to uncomment some blocks of code in the file ```yumi_moveit_config/config/controllers.yaml```, and **comment all the others**. See the following table for more information:
+## IMPORTANT
 
-| Keyword       | Uncomment (block name)    |
+MoveIt! can take a lot of time to communicate with the action servers of all the possible YuMi joints controllers that we have set up. To decrease the loading time, a good strategy is to search only for the appropriate action servers, related to the control strategy that you want to employ on your robot.
+
+Hence, you will need to uncomment some blocks of code in the file ```yumi_moveit_config/config/controllers.yaml```, and **comment all the others**. 
+
+The following table describes which blocks you should leave uncommented depending on the type of control interface you want to use:
+
+| Control interface       | Uncomment (block name)    |
 | ------------- | ------------------------- |
 | ABB driver    | left_arm, right_arm       |
 | RWS           | yumi/joint_traj_pos_controller_l, yumi/joint_traj_pos_controller_r |
 | EGM           | yumi/joint_traj_vel_controller_l, yumi/joint_traj_vel_controller_r |
 
-The motivation for this is that MoveIt! can take a lot of time to communicate with the action servers of all the 6 possible YuMi controllers. To decrease the loading time, a good strategy is to search only for the appropriate action servers, related to the control strategy that you will employ on the real/simulated robot.
+
 
 
 ## MoveGroups
