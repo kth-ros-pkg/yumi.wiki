@@ -1,3 +1,15 @@
+## Preliminaries
+Depending on the control interface that you use for the physical robot, you may need to comment/uncomment some blocks of code in the file ```yumi_moveit_config/config/controllers.yaml```. See the following table for more information:
+
+| Keyword       | Uncomment (block name)    |
+| ------------- | ------------------------- |
+| ABB driver    | left_arm, right_arm       |
+| RWS           | yumi/joint_traj_pos_controller_l, yumi/joint_traj_pos_controller_r |
+| EGM           | yumi/joint_traj_vel_controller_l, yumi/joint_traj_vel_controller_r |
+
+The motivation for this is that MoveIt! can take a lot of time to communicate with the action servers of all the 6 possible YuMi controllers. To decrease the loading time, a good strategy is to search only for the appropriate action servers, related to the control strategy that you will employ on the real/simulated robot.
+
+
 ## MoveGroups
 
 YuMi can be manipulated using its **left arm**, **right arm**, or **both arms** (simultaneous motion). To change the current planning group, click the planning group drop down arrow, and choose the desired planning group.
