@@ -95,7 +95,6 @@ After creating the tasks shown in the table above, restart the YuMi via the Flex
 
 ### RobotWare Services (RWS) - Position control of joints
 
-For setting up the EGM interface, you need to create the following set of tasks:
 
 |          Task          |    TYPE    | Trust Level | Use Mechanical Unit Group |
 |:----------------------:|:----------:|:-----------:|:-------------------------:|
@@ -135,6 +134,50 @@ After creating the tasks shown in the table above, restart the YuMi via the Flex
 | Grippers/GripperMotion_right.mod             |  T_GRIP_Motion_R       |
 | Grippers/HandDriver_right.sys                |  T_GRIP_Motion_R       |
 | EGM/TCameraMain.mod                          |  T_CAMERA         |
+
+
+### ABB Driver - Position control of joints
+
+
+|          Task          |    TYPE    | Trust Level | Use Mechanical Unit Group |
+|:----------------------:|:----------:|:-----------:|:-------------------------:|
+|  T_ROB_L               | NORMAL     |   SysFail   |           rob_l           |
+|  T_ROB_R               | NORMAL     |   SysFail   |           rob_r           |
+|  ROS_MotionServer_L    | NORMAL     |   SysFail   |                           |
+|  ROS_StateServer_L     | NORMAL     |   SysFail   |                           |
+|  ROS_MotionServer_R    | NORMAL     |   SysFail   |                           |
+|  ROS_StateServer_R     | NORMAL     |   SysFail   |                           |
+|  T_GRIP_State          | NORMAL     |   SysFail   |                           |
+|  T_GRIP_Motion         | NORMAL     |   SysFail   |                           |
+|  T_GRIP_Motion_L       | NORMAL     |   SysFail   |                           |
+|  T_GRIP_Motion_R       | NORMAL     |   SysFail   |                           |
+|  T_CAMERA              | NORMAL     |   SysFail   |                           |
+
+
+After creating the tasks shown in the table above, restart the YuMi via the FlexPendant. When it finishes restarting, open RobotStudio, and add the following scripts (all of them located at yumi_hw/rapid/) to each of the tasks specified:
+
+|                     File                     |          Tasks         |          
+| -------------------------------------------- |:----------------------:|
+| RWS/ROS_motion_left.mod                      |  T_ROB_L |
+| RWS/ROS_motion_right.mod                     |  T_ROB_R |
+| RWS/ROS_motionServer_left.mod                |  ROS_MotionServer_L |
+| RWS/ROS_motionServer_right.mod               |  ROS_MotionServer_R |
+| RWS/ROS_stateServer_left.mod                |  ROS_StateServer_L |
+| RWS/ROS_stateServer_right.mod               |  ROS_StateServer_R |
+| RWS/ROS_common.sys             |  ROS_MotionServer_L, ROS_MotionServer_R, ROS_StateServer_L, ROS_StateServer_R, T_ROB_L, T_ROB_R |
+| RWS/ROS_messages.sys           |  ROS_MotionServer_L, ROS_MotionServer_R, ROS_StateServer_L, ROS_StateServer_R, T_ROB_L, T_ROB_R |
+| RWS/ROS_socket.sys             |  ROS_MotionServer_L, ROS_MotionServer_R, ROS_StateServer_L, ROS_StateServer_R, T_ROB_L, T_ROB_R |
+| Grippers/ROS_common.sys                      |  T_GRIP_State, T_GRIP_Motion, T_GRIP_Motion_L, T_GRIP_Motion_R |
+| Grippers/ROS_messages.sys                    |  T_GRIP_State, T_GRIP_Motion, T_GRIP_Motion_L, T_GRIP_Motion_R |
+| Grippers/ROS_socket.sys                      |  T_GRIP_State, T_GRIP_Motion, T_GRIP_Motion_L, T_GRIP_Motion_R |
+| Grippers/Gripper_motionServer.mod            |  T_GRIP_Motion         |
+| Grippers/Gripper_stateServer.mod             |  T_GRIP_State          |
+| Grippers/GripperMotion_left.mod              |  T_GRIP_Motion_L       |
+| Grippers/HandDriver_left.sys                 |  T_GRIP_Motion_L       |
+| Grippers/GripperMotion_right.mod             |  T_GRIP_Motion_R       |
+| Grippers/HandDriver_right.sys                |  T_GRIP_Motion_R       |
+| EGM/TCameraMain.mod                          |  T_CAMERA         |
+
 
 
 # Other Relevant Information
