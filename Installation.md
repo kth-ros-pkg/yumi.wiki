@@ -15,6 +15,7 @@ To install the dependencies for this package run the following commands in a ter
 
 ```
 sudo apt-get install \
+        python-pip \
         protobuf-compiler \
         protobuf-c-compiler \
         ros-kinetic-control-toolbox \
