@@ -4,8 +4,9 @@
   * [How to add tasks to the YuMi controller](https://github.com/kth-ros-pkg/yumi/wiki/Firmware-setup#how-to-add-tasks-to-the-yumi-controller)
   * [How to add modules to tasks](https://github.com/kth-ros-pkg/yumi/wiki/Firmware-setup#how-to-add-modules-to-tasks)
   * [Movement interfaces](https://github.com/kth-ros-pkg/yumi/wiki/Firmware-setup#movement-interfaces) 
-    * Externally Guided Motion (EGM) - Velocity control of joints
-    * Robot Web Services (RWS) - Position control of joints
+    * Externally Guided Motion (EGM)
+    * Robot Web Services (RWS)
+    * ABB Driver
   * [Other Relevant Information](https://github.com/kth-ros-pkg/yumi/wiki/Firmware-setup#other-relevant-information)
   * [Credits](https://github.com/kth-ros-pkg/yumi/wiki/Firmware-setup#credits)
 
