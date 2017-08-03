@@ -100,10 +100,7 @@ After creating the tasks shown in the table above, restart the YuMi via the Flex
 |:----------------------:|:----------:|:-----------:|:-------------------------:|
 |  T_ROB_L               | NORMAL     |   SysFail   |           rob_l           |
 |  T_ROB_R               | NORMAL     |   SysFail   |           rob_r           |
-|  ROS_MotionServer_L    | NORMAL     |   SysFail   |                           |
-|  ROS_StateServer_L     | NORMAL     |   SysFail   |                           |
-|  ROS_MotionServer_R    | NORMAL     |   SysFail   |                           |
-|  ROS_StateServer_R     | NORMAL     |   SysFail   |                           |
+|  ROS_StateServer       | NORMAL     |   SysFail   |                           |
 |  T_GRIP_State          | NORMAL     |   SysFail   |                           |
 |  T_GRIP_Motion         | NORMAL     |   SysFail   |                           |
 |  T_GRIP_Motion_L       | NORMAL     |   SysFail   |                           |
@@ -117,13 +114,10 @@ After creating the tasks shown in the table above, restart the YuMi via the Flex
 | -------------------------------------------- |:----------------------:|
 | RWS/ROS_motion_left.mod                      |  T_ROB_L |
 | RWS/ROS_motion_right.mod                     |  T_ROB_R |
-| RWS/ROS_motionServer_left.mod                |  ROS_MotionServer_L |
-| RWS/ROS_motionServer_right.mod               |  ROS_MotionServer_R |
-| RWS/ROS_stateServer_left.mod                |  ROS_StateServer_L |
-| RWS/ROS_stateServer_right.mod               |  ROS_StateServer_R |
-| RWS/ROS_common.sys             |  ROS_MotionServer_L, ROS_MotionServer_R, ROS_StateServer_L, ROS_StateServer_R, T_ROB_L, T_ROB_R |
-| RWS/ROS_messages.sys           |  ROS_MotionServer_L, ROS_MotionServer_R, ROS_StateServer_L, ROS_StateServer_R, T_ROB_L, T_ROB_R |
-| RWS/ROS_socket.sys             |  ROS_MotionServer_L, ROS_MotionServer_R, ROS_StateServer_L, ROS_StateServer_R, T_ROB_L, T_ROB_R |
+| RWS/ROS_stateServer.mod                |  ROS_StateServer |
+| RWS/ROS_common.sys             |  ROS_StateServer, T_ROB_L, T_ROB_R |
+| RWS/ROS_messages.sys           |  ROS_StateServer, T_ROB_L, T_ROB_R |
+| RWS/ROS_socket.sys             |  ROS_StateServer, T_ROB_L, T_ROB_R |
 | Grippers/ROS_common.sys                      |  T_GRIP_State, T_GRIP_Motion, T_GRIP_Motion_L, T_GRIP_Motion_R |
 | Grippers/ROS_messages.sys                    |  T_GRIP_State, T_GRIP_Motion, T_GRIP_Motion_L, T_GRIP_Motion_R |
 | Grippers/ROS_socket.sys                      |  T_GRIP_State, T_GRIP_Motion, T_GRIP_Motion_L, T_GRIP_Motion_R |
