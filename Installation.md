@@ -18,21 +18,22 @@ sudo apt-get install \
         python-pip \
         protobuf-compiler \
         protobuf-c-compiler \
+        ros-kinetic-assimp-devel \
         ros-kinetic-control-toolbox \
         ros-kinetic-controller-interface \
         ros-kinetic-controller-manager \
+        ros-kinetic-effort-controllers \
+        ros-kinetic-gazebo-ros-control \
         ros-kinetic-joint-limits-interface \
         ros-kinetic-joint-state-publisher \
         ros-kinetic-joint-state-controller \
         ros-kinetic-joint-trajectory-controller \
-        ros-kinetic-position-controllers \
-        ros-kinetic-velocity-controllers \
-        ros-kinetic-effort-controllers \
-        ros-kinetic-transmission-interface \
         ros-kinetic-moveit-core \
         ros-kinetic-moveit-planners \
         ros-kinetic-moveit-ros-planning \
-        ros-kinetic-assimp-devel
+        ros-kinetic-position-controllers \
+        ros-kinetic-transmission-interface \
+        ros-kinetic-velocity-controllers 
 
 sudo pip install --upgrade pyassimp
 ```
