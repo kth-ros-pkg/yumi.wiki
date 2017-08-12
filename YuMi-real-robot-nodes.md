@@ -23,7 +23,7 @@ To do that, press the following **physical buttons** on the FlexPendant:
 
 3. Move all the program pointers of the RAPID routines to main(), by pressing the upper-right corner button that has one centered horizontal line.
 
-4. Press the Play button.
+4. Press the Play button located in the bottom-right corner.
 
 You should see and hear the grippers performing three movements: a full opening, a full closing, and then opening again up to 10cm. This is the **grippers calibration sequence**, and it is advisable to wait for it to finish before running the YuMi ROS nodes.
 
