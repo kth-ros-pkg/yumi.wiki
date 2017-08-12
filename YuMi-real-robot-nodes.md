@@ -13,7 +13,9 @@
   * [EGM diagnostic tools](https://github.com/kth-ros-pkg/yumi/wiki/YuMi-real-robot-nodes#egm-diagnostic-tools)
 
 ## Starting the RAPID scripts (IMPORTANT)
-Everytime you power on the YuMi, or you close the YuMi ROS nodes running on your PC, you need to run the RAPID scripts again (they are Normal tasks inside the IRC5 controller due to safety reasons). To do that, follow these steps:
+Everytime you power on the YuMi, or you close the YuMi ROS nodes running on your PC, you need to run the RAPID scripts again (they are Normal tasks inside the IRC5 controller due to safety reasons). 
+
+To do that, press the following **physical buttons** on the FlexPendant:
 
 1. Toggle the _Motors On_ on the FlexPendant by pressing the upper-right corner button that has three horizontal lines.
 
@@ -21,9 +23,13 @@ Everytime you power on the YuMi, or you close the YuMi ROS nodes running on your
 
 3. Move all the program pointers of the RAPID routines to main(), by pressing the upper-right corner button that has one centered horizontal line.
 
+4. Press the Play button.
+
 You should see and hear the grippers performing three movements: a full opening, a full closing, and then opening again up to 10cm. This is the **grippers calibration sequence**, and it is advisable to wait for it to finish before running the YuMi ROS nodes.
 
 ## Real robot nodes
+
+In order to run the ROS nodes for YuMi, you need to connect an Ethernet cable from your computer, to the YuMi's XP23 port.
 
 Depending on the type of interface installed on YuMi you have to run a different type of node, specified below.
 
