@@ -11,7 +11,7 @@ Run the following commands in a terminal:
 
 ```
 cd $YUMI_WS/src/yumi/yumi_description/urdf/
-rosrun xacro xacro yumi.urdf.xacro arms_interface:=VelocityJointInterface grippers_interface:=EffortJoinInterface yumi_setup:=robot_centric optodaq_sensors:=false -o yumi.urdf
+rosrun xacro xacro yumi.urdf.xacro arms_interface:=VelocityJointInterface grippers_interface:=EffortJoinInterface yumi_setup:=robot_centric -o yumi.urdf
 ```
 
 
