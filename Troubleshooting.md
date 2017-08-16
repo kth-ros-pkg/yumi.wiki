@@ -26,6 +26,6 @@ While controlling the YuMi arms you have to be aware of the joint limits (see th
 
 ### Grippers temperature
 
-The YuMi grippers tend to get very warm when performing opening and closing operations. Hence, it is strongly recommended, to send them a **zero effort command* when they are not being used.
+The YuMi grippers tend to get very warm when performing opening and closing operations. Hence, it is strongly recommended, to send them a **zero effort command** when they are not being used.
 
 This is crucial to take into account if you are using ***3D printed grippers**.
