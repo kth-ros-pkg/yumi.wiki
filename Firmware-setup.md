@@ -182,20 +182,6 @@ After creating the tasks shown in the table above, restart the YuMi via the Flex
 Occasionally, when YuMi is started up, the motors will be set to an off state. To turn the motors on, click the quick access menu button located at the bottom left of the TouchPendant screen. This will open a sidebar on the right of the screen. Click the top-most button (looks likean outlined YuMi) to pull up the _Operator Panel_. Under the text _Motor On/Off_, click the on _On_ button to turn the motors on. From this menu, the operator mode can be changed between automatic and manual mode as described in the section below.
 
 
-**_Common Errors on the FlexPendant_**  
-
-Below is a common error that appears on the FlexPendant. This is a common issue with YuMi robots that may come up when turning on or retting the controller. This is normal, in most cases this error doesn't affect the robot. Be sure to acknowledge the message each time it appears.
-
-When YuMi first attempts to communicate with the grippers, the connections gets dropped. YuMi quickly re-establishes this connections which is why this error doesn't affect the robot in most cases.
-
-```
-Event Message 71367
-No communication with I/O device
-
-Description
-During Start-up no communication was established ...
-...
-```
 
 **_Comments on Creating and Restoring from Backups_**
 
