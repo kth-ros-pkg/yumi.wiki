@@ -34,7 +34,7 @@ This is a common issue with YuMi robots that may come up in three different scen
 * If the grippers are not properly attached to YuMi.
 
 
-Be sure to press **Acknowledge** on the FlexPendant screen each time it appears.
+Be sure to press **Acknowledge** on the FlexPendant screen each time it appears. Furthermore, if it happens while running the RAPID files, restart them.
 
 
 ### Motion supervision
