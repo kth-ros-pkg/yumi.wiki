@@ -13,6 +13,30 @@ The system should restart in a normal state (no failure), without any RAPID task
 ### Re-starting the ROS nodes
 Everytime you power on the YuMi, or you close the YuMi ROS nodes running on your PC, you need to run the RAPID files again (they are Normal tasks inside the IRC5 controller due to safety reasons). To do this, follow the steps described in [Starting the RAPID scripts](https://github.com/kth-ros-pkg/yumi/wiki/YuMi-real-robot-nodes#starting-the-rapid-scripts-important)
 
+### Common Errors on the FlexPendant
+
+Below is a common error that appears on the FlexPendant. 
+
+
+```
+Event Message 71367
+No communication with I/O device
+
+Description
+During Start-up no communication was established ...
+...
+```
+
+This is a common issue with YuMi robots that may come up in three different scenarios:
+
+* When powering on YuMi. The robot attempts to communicate with the grippers, and the connections gets dropped. Nonetheless, YuMi quickly re-establishes the connections.
+* If there is any type of unexpected network traffic (as ping messages) to the YuMi controller, or the grippers.
+* If the grippers are not properly attached to YuMi.
+
+
+Be sure to press **Acknowledge** on the FlexPendant screen each time it appears.
+
+
 ### Motion supervision
 For safety reasons, YuMi has a motion supervision module loaded by default. Motion supervision is the name of a collection of functions for high sensitivity, model-based supervision of the robot. It contains the function for load supervision, jam supervision, and collision detection. Because the supervision is designed to be very sensitive it may trip if there are large process forces acting on the robot. (Source: [ABB Robotics](http://developercenter.robotstudio.com/BlobProxy/manuals/RapidIFDTechRefManual/doc109.html))
 
@@ -20,7 +44,6 @@ If motion supervision triggers, all RAPID tasks are stopped automatically, you w
 
 ### Joint limits
 While controlling the YuMi arms you have to be aware of the joint limits (see the YuMi [URDF](https://github.com/kth-ros-pkg/yumi/blob/egm_modifications/yumi_description/urdf/yumi.xacro) or [Datasheet](https://github.com/YoshuaNava/rplfloor7_manuals/blob/master/ABB%20YuMi/ROBO0317_Yumi_print.pdf)). If you get really close to their values, motion supervision will be triggered, and all rapid tasks will be stopped. Most of the time you will need to turn the motors off, release [the joint brakes](https://raw.githubusercontent.com/YoshuaNava/rplfloor7_manuals/master/Misc/Images/ABB%20YuMi%20joint%20brakes.jpeg), and re-position the joints in such a way that they are far from their limits.
-
 
 
 
