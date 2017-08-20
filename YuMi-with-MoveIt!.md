@@ -34,13 +34,5 @@ roslaunch yumi_moveit_config demo_online.launch
 
 ## Python interface
 
-For an example that describes how to use the MoveIt! Python interface, check the file ```test_moveit.py``` located in the folder ```yumi/yumi_test_controllers/scripts/test_moveit.py```:
-
-
-To execute the aforementioned script, run the YuMi real/simulator node, and the yumi_moveit_config demo_online launch file. Then, run the following command in a terminal:
-
-```
-rosrun yumi_test_controllers test_moveit.py
-```
-
+For a thorough example that describes how to use the MoveIt! Python interface, check the ROS package [yumi_moveit_demos](https://github.com/YoshuaNava/yumi_demos/tree/master/yumi_moveit_demos)
 
