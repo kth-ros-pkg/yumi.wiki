@@ -30,6 +30,7 @@ sudo apt-get install \
         ros-kinetic-joint-trajectory-controller \
         ros-kinetic-moveit-core \
         ros-kinetic-moveit-planners \
+        ros-kinetic-moveit-ros-move-group \
         ros-kinetic-moveit-ros-planning \
         ros-kinetic-position-controllers \
         ros-kinetic-transmission-interface \
