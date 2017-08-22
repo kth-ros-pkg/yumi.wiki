@@ -32,6 +32,8 @@ sudo apt-get install \
         ros-kinetic-moveit-planners \
         ros-kinetic-moveit-ros-move-group \
         ros-kinetic-moveit-ros-planning \
+        ros-kinetic-moveit-ros-visualization \
+        ros-kinetic-moveit-simple-controller-manager \
         ros-kinetic-position-controllers \
         ros-kinetic-transmission-interface \
         ros-kinetic-velocity-controllers 
