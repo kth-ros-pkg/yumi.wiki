@@ -38,6 +38,11 @@ sudo apt-get install \
         ros-kinetic-transmission-interface \
         ros-kinetic-velocity-controllers 
 
+```
+
+
+```
+sudo pip install pyftpdlib
 sudo pip install --upgrade pyassimp
 ```
 
