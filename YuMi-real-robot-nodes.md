@@ -33,7 +33,7 @@ In order to run the ROS nodes for YuMi, you need to connect an Ethernet cable fr
 
 Depending on the type of interface installed on YuMi you have to run a different type of node, specified below.
 
-### RWS interface
+### ABB driver interface
 
 This interface allows position control of the joints by means of trajectory position controllers.
 
