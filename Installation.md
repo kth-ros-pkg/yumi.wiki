@@ -28,6 +28,7 @@ sudo apt-get install \
         ros-kinetic-joint-state-publisher \
         ros-kinetic-joint-state-controller \
         ros-kinetic-joint-trajectory-controller \
+        ros-kinetic-moveit-commander \
         ros-kinetic-moveit-core \
         ros-kinetic-moveit-planners \
         ros-kinetic-moveit-ros-move-group \
