@@ -5,6 +5,8 @@
   * [Datasheet](https://github.com/YoshuaNava/rplfloor7_manuals/blob/master/ABB%20YuMi/ROBO0317_Yumi_print.pdf)
   * [Product specification - IRB14000](https://github.com/YoshuaNava/rplfloor7_manuals/blob/master/ABB%20YuMi/Product%20specification%20-%20IRB14000.pdf)
   * [Release notes - RobotStudio Online YuMi](https://github.com/YoshuaNava/rplfloor7_manuals/blob/master/ABB%20YuMi/ReleaseNotesRobotStudioOnlineYuMi%202.1.pdf)
+  * [Gripper cameras datasheet](https://github.com/YoshuaNava/rplfloor7_manuals/blob/master/ABB%20YuMi/AE3%20Advantage%20Engines%20Datasheet.pdf)
+
 
 * YuMi Internal Controller
   * [Application manual - Controller software IRC5](https://github.com/YoshuaNava/rplfloor7_manuals/blob/master/ABB%20YuMi/Application%20manual%20-%20Controller%20software%20IRC5.pdf) 
