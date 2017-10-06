@@ -9,6 +9,14 @@
 Currently, YuMi only allows very simple control of the grippers, by setting an **effort command in the range [-20, 20].**
 
 
+## Grippers state
+
+If you want to check the grippers position at any moment, run the following command:
+
+```
+rostopic echo /yumi/gripper_states
+```
+
 ## ROS service interface
 
 For the ROS service interface the YuMi grippers have been assigned the following IDs:
