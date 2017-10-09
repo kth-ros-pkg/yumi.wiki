@@ -1,5 +1,5 @@
 
-# Gripper Cameras setup
+# Cameras basic setup
 
 ## RobotStudio
 
