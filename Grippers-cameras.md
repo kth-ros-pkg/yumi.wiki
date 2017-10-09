@@ -104,6 +104,7 @@ The gripper cameras firmware can be a bit picky regarding the type of FTP server
 <img src="https://raw.githubusercontent.com/YoshuaNava/rplfloor7_manuals/master/Misc/GrippersCamerasTutorialPictures/CognexInsight-PassiveFTPSetup.png" width="800"/>
 </div>
 
+---
 
 # PC setup
 
