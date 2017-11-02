@@ -1,4 +1,4 @@
-## IMPORTANT
+## IMPORTANT - YuMi Controllers
 
 MoveIt! can take a lot of time to communicate with the action servers of all the possible YuMi joints controllers that we have set up. To decrease the loading time, a good strategy is to search only for the appropriate action servers, related to the control strategy that you want to employ on your robot.
 
@@ -38,7 +38,7 @@ For a thorough example that describes how to use the MoveIt! Python interface, c
 
 ---
 
-## IMPORTANT - Changes in the URDF
+## Changes in the URDF
 If you need to make any changes to the YuMi URDF, then you will need to update the MoveIt! configuration files accordingly.
 
 The first thing you will need to do is to update the pre-built URDF file that is saved inside the yumi_description sub-folders:
