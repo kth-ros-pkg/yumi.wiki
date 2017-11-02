@@ -36,3 +36,22 @@ roslaunch yumi_moveit_config demo_online.launch
 
 For a thorough example that describes how to use the MoveIt! Python interface, check the ROS package [yumi_moveit_demos](https://github.com/YoshuaNava/yumi_demos/tree/master/yumi_moveit_demos)
 
+---
+
+## IMPORTANT - Changes in the URDF
+If you need to make any changes to the YuMi URDF, then you will need to update the MoveIt! configuration files accordingly.
+
+The first thing you will need to do is to update the pre-built URDF file that is saved inside the yumi_description sub-folders:
+
+```
+cd $YUMI_WS/src/yumi/yumi_description/urdf/
+rosrun xacro xacro yumi.urdf.xacro arms_interface:=VelocityJointInterface grippers_interface:=EffortJoinInterface yumi_setup:=default -o yumi.urdf
+```
+
+Then, you will need to run the MoveIt! Setup Assistant, and modify accordingly the YuMi config through the wizard:
+
+```
+roslaunch yumi_moveit_config setup_assistant.launch
+```
+
+**Note**: do not overwrite the files **yumi_moveit_controller_manager.launch.xml** and **trajectory_execution.launch.xml**. They are already set up for best performance with YuMi.
