@@ -72,8 +72,33 @@ git clone https://github.com/ros-industrial/abb.git
 rm -rf abb/abb_irb4400_support abb/abb_resources
 git clone git@gits-15.sys.kth.se:RPL-Internal/abb_experimental.git  ## You need to set up your KTH-git public key first
 git clone https://github.com/kth-ros-pkg/yumi.git
-cd yumi
-git checkout origin/egm_modifications
+```
+
+We regularly maintain a number of branches that contain particular features for projects within our lab. These are:
+
+
+|          Branch          |    Description    |    Features/Add-ons   |
+|:------------------------:|:-----------------:|:---------------------:|
+|  egm_modifications       | Bleeding edge |  RWS + EGM + gripper cameras + grippers  |
+|  optodaq_sensors         | Optoforce F/T sensors  |  F/T sensors embedded in RobotHW interface and URDF |
+|  project/AUTOMED         |  ---    |   Aluminium pedestal   |
+|  project/FACT            | SSF FACT project  |  Kinect, aluminium pedestal, custom URDF  |
+
+It must be noted that all our branches require the ABB EGM and RWS libraries. Now, if you want to checkout a specific branch, run:
+
+```
+cd $YUMI_WS/src/yumi
+git checkout origin/<branch_name>       ## Replace <branch_name> with the branch you want to checkout
+```
+
+IMPORTANT: if you want to use the *Optoforce 6 axis Force/Torque sensors* and check out the YuMi branch '''optodaq_sensors'''. For doing this, apart from checking out that branch, you should run the following commands:
+
+```
+cd $YUMI_WS/src
+git clone https://github.com/kth-ros-pkg/optoforce.git
+git clone https://github.com/kth-ros-pkg/optoforce_ros.git
+git clone https://github.com/kth-ros-pkg/etherdaq_ros.git
+git clone https://github.com/YoshuaNava/force_torque_tools.git
 ```
 
 
@@ -100,7 +125,7 @@ cd src/
 rm -rf yumi
 git clone https://github.com/kth-ros-pkg/yumi.git
 cd yumi
-git checkout origin/egm_modifications
+git checkout origin/<branch_name>
 cd $YUMI_WS
 catkin_make -DCMAKE_BUILD_TYPE=Release
 ```
