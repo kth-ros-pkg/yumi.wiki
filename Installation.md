@@ -77,9 +77,9 @@ git clone https://github.com/kth-ros-pkg/yumi.git
 We regularly maintain a number of branches that contain particular features for projects within our lab. These are:
 
 
-|          Branch          |    Description    |    Features/Add-ons   |
+|        Branch name       |    Description    |    Features/Add-ons   |
 |:------------------------:|:-----------------:|:---------------------:|
-|  egm_modifications       | Bleeding edge |  RWS + EGM + gripper cameras + grippers  |
+|  egm_modifications       | Bleeding edge support |  RWS + EGM + gripper cameras + grippers  |
 |  optodaq_sensors         | Optoforce F/T sensors  |  F/T sensors embedded in RobotHW interface and URDF |
 |  project/AUTOMED         |  ---    |   Aluminium pedestal   |
 |  project/FACT            | SSF FACT project  |  Kinect, aluminium pedestal, custom URDF  |
@@ -91,7 +91,7 @@ cd $YUMI_WS/src/yumi
 git checkout origin/<branch_name>       ## Replace <branch_name> with the branch you want to checkout
 ```
 
-IMPORTANT: if you want to use the *Optoforce 6 axis Force/Torque sensors* and check out the YuMi branch '''optodaq_sensors'''. For doing this, apart from checking out that branch, you should run the following commands:
+IMPORTANT: if you want to use the *Optoforce 6 axis Force/Torque sensors* you'll need to check out the YuMi branch '''optodaq_sensors''' and clone other repositories that contain the sensor drivers. For cloning the sensor dependencies, run:
 
 ```
 cd $YUMI_WS/src
