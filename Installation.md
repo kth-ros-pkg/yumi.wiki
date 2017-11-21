@@ -84,7 +84,8 @@ We regularly maintain a number of branches that contain particular features for 
 |  project/AUTOMED         |  ---    |   Aluminium pedestal   |
 |  project/FACT            | SSF FACT project  |  Kinect, aluminium pedestal, custom URDF  |
 
-It must be noted that all our branches require the ABB EGM and RWS libraries. Now, if you want to checkout a specific branch, run:
+
+If you want to checkout a specific branch, run:
 
 ```
 cd $YUMI_WS/src/yumi
