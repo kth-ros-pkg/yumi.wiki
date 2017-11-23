@@ -23,6 +23,7 @@ sudo apt-get install \
         ros-kinetic-controller-interface \
         ros-kinetic-controller-manager \
         ros-kinetic-effort-controllers \
+        ros-kinetic-force-torque-sensor-controller \
         ros-kinetic-gazebo-ros-control \
         ros-kinetic-joint-limits-interface \
         ros-kinetic-joint-state-publisher \
@@ -36,9 +37,9 @@ sudo apt-get install \
         ros-kinetic-moveit-ros-visualization \
         ros-kinetic-moveit-simple-controller-manager \
         ros-kinetic-position-controllers \
+        ros-kinetic-rqt-joint-trajectory-controller \
         ros-kinetic-transmission-interface \
         ros-kinetic-velocity-controllers 
-
 ```
 
 
