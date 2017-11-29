@@ -156,6 +156,7 @@ After creating the tasks shown in the table above, restart the YuMi via the Flex
 ### Grippers and camera
 
 Tasks
+
 |          Task          |    TYPE    | Use Mechanical Unit Group |
 |:----------------------:|:----------:|:-------------------------:|
 |  T_GRIP_State          | NORMAL     |                           |
@@ -166,6 +167,7 @@ Tasks
 
 
 Modules
+
 |                     File                     |          Tasks         |
 | -------------------------------------------- |:----------------------:|
 | Grippers/ROS_common.sys                      |  T_GRIP_State, T_GRIP_Motion, T_GRIP_Motion_L, T_GRIP_Motion_R |
