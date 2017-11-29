@@ -26,7 +26,7 @@ To make sure the steps below will work properly, you need to check that the most
 
 __Part 8__ - _Controller Tab > Access Group > Request Write Access_
 
-Now your computer running RobotStudio now has access to the YuMi controller. First you will need to check which software version is installed and install the Smart Gripper add-on package if you have not done so yet. To do this, do the following.
+Now your computer running RobotStudio has access to the YuMi controller. First you will need to check which software version is installed and install the Smart Gripper add-on package if you have not done so yet. To do this, do the following.
 
 1. Go to the _Add-In_s tab found at the top of the RobotStudio window
 2. Click the _RobotWare_ button if it is not currently displaying
@@ -40,7 +40,7 @@ Now your computer running RobotStudio now has access to the YuMi controller. Fir
 10. The RobotWare and SmartGripper need to be added in this window
 11. To add the packages, click _Add..._ and add both the RobotWare and SmartGripper packages
 12. Once this is done, all the neccessary packages have been installed then click _Next_
-13. A license should be dispalyed in the current window, click _Next_ again
+13. A license should be displayed in the current window, click _Next_ again
 14. The following controller options need to be enabled:
   * PC Interface (616-1) found at: _System Options > Communication > PC Interface_
   * Multitasking (623-1) found at: _System Options > Engineering Tools > Multitasking_ __**__
@@ -62,17 +62,31 @@ YuMi should now have the required software, packages, and controller settings ne
 
 ### Externally Guided Motion (EGM) - Velocity control of joints
 
-For setting up the EGM interface, you need to create the following set of tasks:
+You'll first need to create a set of signals to be triggered via the RWS API:
 
-|          Task          |    TYPE    | Trust Level | Use Mechanical Unit Group |
-|:----------------------:|:----------:|:-----------:|:-------------------------:|
-|  T_ROB_L               | NORMAL     |   SysFail   |           rob_l           |
-|  T_ROB_R               | NORMAL     |   SysFail   |           rob_r           |
-|  T_GRIP_State          | NORMAL     |   SysFail   |                           |
-|  T_GRIP_Motion         | NORMAL     |   SysFail   |                           |
-|  T_GRIP_Motion_L       | NORMAL     |   SysFail   |                           |
-|  T_GRIP_Motion_R       | NORMAL     |   SysFail   |                           |
-|  T_CAMERA              | NORMAL     |   SysFail   |                           |
+|          Task          |       TYPE       |     Access level    |
+|:----------------------:|:----------------:|:-------------------:|
+|  EGM_START_JOINT       |  Digital Input   |        All          |
+|  EGM_START_POSE        |  Digital Input   |        All          |
+|  EGM_STOP              |  Digital Input   |        All          |
+|  GO_TO_HOME_POSITION   |  Digital Input   |        All          |
+|  RUN_CAMERA_COMMAND    |  Digital Input   |        All          |
+|  RUN_SG_COMMAND        |  Digital Input   |        All          |
+
+
+
+
+Next, create the following set of tasks:
+
+|          Task          |    TYPE    | Use Mechanical Unit Group |
+|:----------------------:|:----------:|:-------------------------:|
+|  T_ROB_L               | NORMAL     |           rob_l           |
+|  T_ROB_R               | NORMAL     |           rob_r           |
+|  T_GRIP_State          | NORMAL     |                           |
+|  T_GRIP_Motion         | NORMAL     |                           |
+|  T_GRIP_Motion_L       | NORMAL     |                           |
+|  T_GRIP_Motion_R       | NORMAL     |                           |
+|  T_CAMERA              | NORMAL     |                           |
 
 
 After creating the tasks shown in the table above, restart the YuMi via the FlexPendant. When it finishes restarting, open RobotStudio, and add the following scripts (all of them located at yumi_hw/rapid/) to each of the tasks specified:
@@ -93,6 +107,8 @@ After creating the tasks shown in the table above, restart the YuMi via the Flex
 | Grippers/GripperMotion_right.mod             |  T_GRIP_Motion_R       |
 | Grippers/HandDriver_right.sys                |  T_GRIP_Motion_R       |
 | EGM/TCameraMain.mod                          |  T_CAMERA         |
+
+
 
 ### RobotWare Services (RWS) - Position control of joints
 
