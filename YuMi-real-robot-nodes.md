@@ -41,7 +41,7 @@ This interface allows position control of the joints by means of trajectory posi
 roslaunch yumi_support robot_interface.launch
 ```
 
-**Note**: additional to this, the parameters ```MAX_NUM_JOINTS``` of ```industrial_core/include/simple_message/joint_data.h``` must have a value of ```10```.
+**Note**: additional to this, the parameters ```MAX_NUM_JOINTS``` of ```industrial_core/simple_message/include/simple_message/joint_data.h``` must have a value of ```10```.
 
 
 ### EGM interface
