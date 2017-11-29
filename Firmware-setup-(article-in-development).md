@@ -114,10 +114,10 @@ After creating the tasks shown in the table above, restart the YuMi via the Flex
 | -------------------------------------------- |:----------------------:|
 | RWS/ROS_motion_left.mod                      |  T_ROB_L |
 | RWS/ROS_motion_right.mod                     |  T_ROB_R |
-| RWS/ROS_stateServer.mod                |  ROS_StateServer |
-| RWS/ROS_common.sys             |  ROS_StateServer, T_ROB_L, T_ROB_R |
-| RWS/ROS_messages.sys           |  ROS_StateServer, T_ROB_L, T_ROB_R |
-| RWS/ROS_socket.sys             |  ROS_StateServer, T_ROB_L, T_ROB_R |
+| RWS/ROS_stateServer.mod                      |  ROS_StateServer |
+| RWS/ROS_common.sys                           |  All |
+| RWS/ROS_messages.sys                         |  All |
+| RWS/ROS_socket.sys                           |  All |
 
 
 
@@ -139,15 +139,15 @@ After creating the tasks shown in the table above, restart the YuMi via the Flex
 
 |                     File                     |          Tasks         |
 | -------------------------------------------- |:----------------------:|
-| RWS/ROS_motion_left.mod                      |  T_ROB_L |
-| RWS/ROS_motion_right.mod                     |  T_ROB_R |
-| RWS/ROS_motionServer_left.mod                |  ROS_MotionServer_L |
-| RWS/ROS_motionServer_right.mod               |  ROS_MotionServer_R |
-| RWS/ROS_stateServer_left.mod                |  ROS_StateServer_L |
-| RWS/ROS_stateServer_right.mod               |  ROS_StateServer_R |
-| RWS/ROS_common.sys             |  ROS_MotionServer_L, ROS_MotionServer_R, ROS_StateServer_L, ROS_StateServer_R, T_ROB_L, T_ROB_R |
-| RWS/ROS_messages.sys           |  ROS_MotionServer_L, ROS_MotionServer_R, ROS_StateServer_L, ROS_StateServer_R, T_ROB_L, T_ROB_R |
-| RWS/ROS_socket.sys             |  ROS_MotionServer_L, ROS_MotionServer_R, ROS_StateServer_L, ROS_StateServer_R, T_ROB_L, T_ROB_R |
+| ABB_driver/ROS_motion_left.mod                      |  T_ROB_L |
+| ABB_driver/ROS_motion_right.mod                     |  T_ROB_R |
+| ABB_driver/ROS_motionServer_left.mod                |  ROS_MotionServer_L |
+| ABB_driver/ROS_motionServer_right.mod               |  ROS_MotionServer_R |
+| ABB_driver/ROS_stateServer_left.mod                |  ROS_StateServer_L |
+| ABB_driver/ROS_stateServer_right.mod               |  ROS_StateServer_R |
+| ABB_driver/ROS_common.sys             |  All RWS tasks |
+| ABB_driver/ROS_messages.sys           |  All RWS tasks |
+| ABB_driver/ROS_socket.sys             |  All RWS tasks |
 
 
 
@@ -170,15 +170,15 @@ Modules
 
 |                     File                     |          Tasks         |
 | -------------------------------------------- |:----------------------:|
-| Grippers/ROS_common.sys                      |  T_GRIP_State, T_GRIP_Motion, T_GRIP_Motion_L, T_GRIP_Motion_R |
-| Grippers/ROS_messages.sys                    |  T_GRIP_State, T_GRIP_Motion, T_GRIP_Motion_L, T_GRIP_Motion_R |
-| Grippers/ROS_socket.sys                      |  T_GRIP_State, T_GRIP_Motion, T_GRIP_Motion_L, T_GRIP_Motion_R |
 | Grippers/Gripper_motionServer.mod            |  T_GRIP_Motion         |
 | Grippers/Gripper_stateServer.mod             |  T_GRIP_State          |
 | Grippers/GripperMotion_left.mod              |  T_GRIP_Motion_L       |
 | Grippers/HandDriver_left.sys                 |  T_GRIP_Motion_L       |
 | Grippers/GripperMotion_right.mod             |  T_GRIP_Motion_R       |
 | Grippers/HandDriver_right.sys                |  T_GRIP_Motion_R       |
+| Grippers/ROS_common.sys                      |  All T_GRIP_XXX tasks |
+| Grippers/ROS_messages.sys                    |  All T_GRIP_XXX tasks |
+| Grippers/ROS_socket.sys                      |  All T_GRIP_XXX tasks |
 | EGM/TCameraMain.mod                          |  T_CAMERA         |
 
 
