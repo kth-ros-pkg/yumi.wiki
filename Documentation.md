@@ -40,7 +40,3 @@
 * Australis Engineering - [The YuMi robot playing bartender](https://www.youtube.com/watch?v=uwXmuHd_TBQ)
 * DanRobotics A/S - [YuMi the Pancake-Robot](https://www.youtube.com/watch?v=U7XL9_0dSJs)
 
-
-# Mobile YuMi solutions
-
-If you want to use the **Clearpath Ridgeback** mobile base with YuMi, there is a separate ROS package ([ridgeback_yumi](https://github.com/YoshuaNava/ridgeback_yumi)) that has been developed for that at RPL.
