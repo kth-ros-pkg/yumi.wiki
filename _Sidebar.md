@@ -23,8 +23,8 @@
 [[Mobile platforms]]
 
 # Further information
-[[URDF]]
-
 [[Documentation]]
 
 [[Troubleshooting]]
+
+[[URDF]]
