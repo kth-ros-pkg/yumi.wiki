@@ -11,7 +11,8 @@ The system should restart in a normal state (no failure), without any RAPID task
 
 
 ### Re-starting the ROS nodes
-Everytime you power on the YuMi, or you close the YuMi ROS nodes running on your PC, you need to run the RAPID files again (they are Normal tasks inside the IRC5 controller due to safety reasons). To do this, follow the steps described in [Starting the RAPID scripts](https://github.com/kth-ros-pkg/yumi/wiki/YuMi-real-robot-nodes#starting-the-rapid-scripts-important)
+Everytime you power on the YuMi, or you close the YuMi ROS nodes running on your PC, you need to run the RAPID files again (they are Normal tasks inside the IRC5 controller due to safety reasons). To do this, follow the steps described in [Starting the RAPID scripts](https://github.com/kth-ros-pkg/yumi/wiki/Live-robot#starting-the-rapid-scripts-important)
+
 
 ### Common Errors on the FlexPendant
 
@@ -52,3 +53,12 @@ While controlling the YuMi arms you have to be aware of the joint limits (see th
 The YuMi grippers tend to get very warm when performing opening and closing operations. Hence, it is strongly recommended, to send them a **zero effort command** when they are not being used.
 
 This is crucial to take into account if you are using **3D printed grippers**.
+
+
+
+### EGM diagnostic tools
+If you want to gather information about EGM performance, you can do so by subscribing to the following topics:
+
+```
+/yumi/egm_control_period 
+```
