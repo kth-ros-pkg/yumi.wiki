@@ -53,14 +53,7 @@ YuMi should now have the required software, packages, and controller settings ne
 
 
 # Manual firmware setup
-
-## How to add tasks to the YuMi controller
-
-## How to add modules to tasks
-
-## Movement interfaces 
-
-### Externally Guided Motion (EGM) - Velocity control of joints
+### Externally Guided Motion (EGM) - Velocity control
 
 You'll first need to create a set of signals to be triggered via the RWS API:
 
@@ -84,7 +77,7 @@ Next, create the following set of tasks:
 |  T_ROB_R               | NORMAL     |           rob_r           |
 
 
-After creating the tasks shown in the table above, restart the YuMi via the FlexPendant. When it finishes restarting, open RobotStudio, and add the following scripts (all of them located at yumi_hw/rapid/) to each of the tasks specified:
+After creating the tasks shown in the table above, restart the YuMi via the FlexPendant. When it finishes restarting, open RobotStudio, and add the following scripts (all of them located in yumi_hw/rapid/) to each of the tasks specified:
 
 |                     File                     |          Tasks         |          
 | -------------------------------------------- |:----------------------:|
@@ -97,8 +90,9 @@ After creating the tasks shown in the table above, restart the YuMi via the Flex
 
 
 
-### RobotWare Services (RWS) - Position control of joints
+### RobotWare Services (RWS) - Position control
 
+Create the following set of tasks:
 
 |          Task          |    TYPE    | Use Mechanical Unit Group |
 |:----------------------:|:----------:|:-------------------------:|
@@ -108,7 +102,7 @@ After creating the tasks shown in the table above, restart the YuMi via the Flex
 
 
 
-After creating the tasks shown in the table above, restart the YuMi via the FlexPendant. When it finishes restarting, open RobotStudio, and add the following scripts (all of them located at yumi_hw/rapid/) to each of the tasks specified:
+After creating the tasks shown in the table above, restart the YuMi via the FlexPendant. When it finishes restarting, open RobotStudio, and add the following scripts (all of them located in yumi_hw/rapid/) to each of the tasks specified:
 
 |                     File                     |          Tasks         |          
 | -------------------------------------------- |:----------------------:|
@@ -121,8 +115,9 @@ After creating the tasks shown in the table above, restart the YuMi via the Flex
 
 
 
-### ABB Driver - Position control of joints
+## ABB Driver - Position control
 
+Create the following set of tasks:
 
 |          Task          |    TYPE    | Use Mechanical Unit Group |
 |:----------------------:|:----------:|:-------------------------:|
@@ -135,7 +130,7 @@ After creating the tasks shown in the table above, restart the YuMi via the Flex
 
 
 
-After creating the tasks shown in the table above, restart the YuMi via the FlexPendant. When it finishes restarting, open RobotStudio, and add the following scripts (all of them located at yumi_hw/rapid/) to each of the tasks specified:
+After creating the tasks shown in the table above, restart the YuMi via the FlexPendant. When it finishes restarting, open RobotStudio, and add the following scripts (all of them located in yumi_hw/rapid/) to each of the tasks specified:
 
 |                     File                     |          Tasks         |
 | -------------------------------------------- |:----------------------:|
@@ -153,9 +148,9 @@ After creating the tasks shown in the table above, restart the YuMi via the Flex
 
 
 
-### Grippers and camera
+## Grippers and cameras
 
-Tasks
+Tasks:
 
 |          Task          |    TYPE    | Use Mechanical Unit Group |
 |:----------------------:|:----------:|:-------------------------:|
@@ -166,7 +161,7 @@ Tasks
 |  T_CAMERA              | NORMAL     |                           |
 
 
-Modules
+Modules:
 
 |                     File                     |          Tasks         |
 | -------------------------------------------- |:----------------------:|
