@@ -1,7 +1,7 @@
 # Index
-* [Important note on grippers control](https://github.com/kth-ros-pkg/yumi/wiki/YuMi-grippers-control/_edit#important-note-on-grippers-control)
-* [ROS service interface](https://github.com/kth-ros-pkg/yumi/wiki/YuMi-grippers-control#ros-service-interface)
-* [ROS topic interface](https://github.com/kth-ros-pkg/yumi/wiki/YuMi-grippers-control#ros-topic-interface)
+* [Important note on grippers control](https://github.com/kth-ros-pkg/yumi/wiki/Grippers-control/_edit#important-note-on-grippers-control)
+* [ROS service interface](https://github.com/kth-ros-pkg/yumi/wiki/Grippers-control#ros-service-interface)
+* [ROS topic interface](https://github.com/kth-ros-pkg/yumi/wiki/Grippers-control#ros-topic-interface)
 
 
 ## Important note on grippers control
