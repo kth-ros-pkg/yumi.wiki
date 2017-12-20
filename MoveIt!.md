@@ -2,7 +2,7 @@
 
 MoveIt! can take a lot of time to communicate with the action servers of all the possible YuMi joints controllers that we have set up. To decrease the loading time, a good strategy is to search only for the appropriate action servers, related to the control strategy that you want to employ on your robot.
 
-Hence, you will need to uncomment some blocks of code in the file ```yumi_moveit_config/config/controllers.yaml```, and **comment all the others**. 
+If you want to1 use controllers that are not velocity_controllers/JointTrajectoryController (the type we use the most with MoveIt!), you will need to uncomment some blocks of code in the file ```yumi_moveit_config/config/controllers.yaml```, and **comment all the others**. 
 
 The following table describes which blocks you should leave uncommented depending on the type of control interface you want to use:
 
@@ -17,18 +17,17 @@ The following table describes which blocks you should leave uncommented dependin
 
 ## MoveGroups
 
-YuMi can be manipulated using its **left arm**, **right arm**, or **both arms** (simultaneous motion). To change the current planning group, click the planning group drop down arrow, and choose the desired planning group.
-
+YuMi can be manipulated using its **left arm**, **right arm**, or **both arms** (simultaneous motion) move groups. 
 
 
 ## Motion Planning user interface in Rviz
-To run the MoveIt! server for YuMi, first set up either the Gazebo simulator, or the connection to the real robot. (See [real robot nodes](https://github.com/kth-ros-pkg/yumi/wiki/YuMi-real-robot-nodes) and [simulator nodes](https://github.com/kth-ros-pkg/yumi/wiki/YuMi-simulator-nodes))
-
+To run the MoveIt! server for YuMi, first set up either the Gazebo simulator, or the connection to the real robot. (See [Live robot](https://github.com/kth-ros-pkg/yumi/wiki/Live-robot) and [simulator](https://github.com/kth-ros-pkg/yumi/wiki/Simulator))
 
 ```
 roslaunch yumi_moveit_config demo_online.launch
 ```
 
+To change the current planning group, open the planning request sub-menu, then click on planning group drop down arrow, and choose the desired planning group.
 
 
 
