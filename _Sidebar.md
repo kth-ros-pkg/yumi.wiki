@@ -2,7 +2,7 @@
 # Setup
 [[Installation]]
 
-[[Firmware]]
+[[Network setup]]
 
 [[Control interfaces]]
 
@@ -26,5 +26,7 @@
 [[Documentation]]
 
 [[Troubleshooting]]
+
+[[Firmware]]
 
 [[URDF]]
