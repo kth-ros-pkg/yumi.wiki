@@ -1,14 +1,14 @@
 # Index
-* [Updating YuMi Software and Firmware](https://github.com/kth-ros-pkg/yumi/wiki/Firmware-setup#updating-yumi-software-and-firmware)
-* [Manual firmware setup](https://github.com/kth-ros-pkg/yumi/wiki/Firmware-setup#updating-yumi/wifi/Firmware-setup#manual-firmware-setup)
-  * [How to add tasks to the YuMi controller](https://github.com/kth-ros-pkg/yumi/wiki/Firmware-setup#how-to-add-tasks-to-the-yumi-controller)
-  * [How to add modules to tasks](https://github.com/kth-ros-pkg/yumi/wiki/Firmware-setup#how-to-add-modules-to-tasks)
-  * [Movement interfaces](https://github.com/kth-ros-pkg/yumi/wiki/Firmware-setup#movement-interfaces) 
+* [Updating YuMi Software and Firmware](https://github.com/kth-ros-pkg/yumi/wiki/Firmware#updating-yumi-software-and-firmware)
+* [Manual firmware setup](https://github.com/kth-ros-pkg/yumi/wiki/Firmware#updating-yumi/wifi/Firmware#manual-firmware-setup)
+  * [How to add tasks to the YuMi controller](https://github.com/kth-ros-pkg/yumi/wiki/Firmware#how-to-add-tasks-to-the-yumi-controller)
+  * [How to add modules to tasks](https://github.com/kth-ros-pkg/yumi/wiki/Firmware#how-to-add-modules-to-tasks)
+  * [Movement interfaces](https://github.com/kth-ros-pkg/yumi/wiki/Firmware#movement-interfaces) 
     * Externally Guided Motion (EGM)
     * Robot Web Services (RWS)
     * ABB Driver
-  * [Other Relevant Information](https://github.com/kth-ros-pkg/yumi/wiki/Firmware-setup#other-relevant-information)
-  * [Credits](https://github.com/kth-ros-pkg/yumi/wiki/Firmware-setup#credits)
+  * [Other Relevant Information](https://github.com/kth-ros-pkg/yumi/wiki/Firmware#other-relevant-information)
+  * [Credits](https://github.com/kth-ros-pkg/yumi/wiki/Firmware#credits)
 
 # Updating YuMi Software and Firmware
 
