@@ -33,7 +33,7 @@ To change the current planning group, open the planning request sub-menu, then c
 
 ## Python interface
 
-For a thorough example that describes how to use the MoveIt! Python interface, check the ROS package [yumi_moveit_demos](https://github.com/YoshuaNava/yumi_demos/tree/master/yumi_moveit_demos)
+For a thorough example that describes how to use the MoveIt! Python interface, check the ROS package [yumi_moveit_demos](https://github.com/kth-ros-pkg/yumi_demos/tree/master/yumi_moveit_demos)
 
 ---
 
