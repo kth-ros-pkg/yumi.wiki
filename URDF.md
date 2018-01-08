@@ -1,6 +1,6 @@
 # Index
-* [How to export YuMi's URDF from the xacro files](https://github.com/kth-ros-pkg/yumi/wiki/Miscelaneous#how-to-export-yumis-urdf-from-the-xacro-files)
-* [How to obtain a tree representation of YuMi kinematic chain](https://github.com/kth-ros-pkg/yumi/wiki/Miscelaneous#how-to-obtain-a-tree-representation-of-yumi-kinematic-chain)
+* [How to export YuMi's URDF from the xacro files](https://github.com/kth-ros-pkg/yumi/wiki/URDF#how-to-export-yumis-urdf-from-the-xacro-files)
+* [How to obtain a tree representation of YuMi kinematic chain](https://github.com/kth-ros-pkg/yumi/wiki/URDF#how-to-obtain-a-tree-representation-of-yumi-kinematic-chain)
 
 
 ## How to export YuMi's URDF from the xacro files
