@@ -1,5 +1,5 @@
 # Index
-* [Starting the RAPID scripts (IMPORTANT)](https://github.com/kth-ros-pkg/yumi/wiki/YuMi-live-robot#starting-the-rapid-scripts-important)
+* [Starting the RAPID scripts (IMPORTANT)](https://github.com/kth-ros-pkg/yumi/wiki/Live-robot#starting-the-rapid-scripts-important)
 * Real robot nodes
   * [RWS interface](https://github.com/kth-ros-pkg/yumi/wiki/Live-robot#rws-interface)
   * [EGM interface](https://github.com/kth-ros-pkg/yumi/wiki/Live-robot#egm-interface)
