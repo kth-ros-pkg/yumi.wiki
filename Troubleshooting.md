@@ -44,7 +44,7 @@ For safety reasons, YuMi has a motion supervision module loaded by default. Moti
 If motion supervision triggers, all RAPID tasks are stopped automatically, you will need to **restart** the ROS nodes for YuMi.
 
 ### Joint limits
-While controlling the YuMi arms you have to be aware of the joint limits (see the YuMi [URDF](https://github.com/kth-ros-pkg/yumi/blob/egm_modifications/yumi_description/urdf/yumi.xacro) or [Datasheet](https://github.com/YoshuaNava/rplfloor7_manuals/blob/master/ABB%20YuMi/ROBO0317_Yumi_print.pdf)). If you get really close to their values, motion supervision will be triggered, and all rapid tasks will be stopped. Most of the time you will need to turn the motors off, release [the joint brakes](https://raw.githubusercontent.com/YoshuaNava/rplfloor7_manuals/master/Misc/Images/ABB%20YuMi%20joint%20brakes.jpeg), and re-position the joints in such a way that they are far from their limits.
+While controlling the YuMi arms you have to be aware of the joint limits (see the YuMi [URDF](https://github.com/kth-ros-pkg/yumi/blob/egm_modifications/yumi_description/urdf/yumi.xacro) or [Datasheet](https://github.com/kth-ros-pkg/rplfloor7_manuals/blob/master/ABB%20YuMi/ROBO0317_Yumi_print.pdf)). If you get really close to their values, motion supervision will be triggered, and all rapid tasks will be stopped. Most of the time you will need to turn the motors off, release [the joint brakes](https://raw.githubusercontent.com/kth-ros-pkg/rplfloor7_manuals/master/Misc/Images/ABB%20YuMi%20joint%20brakes.jpeg), and re-position the joints in such a way that they are far from their limits.
 
 
 
