@@ -18,13 +18,13 @@ First of all, you need to connect to YuMi's internal controller, by doing the fo
 Once you have connected to the internal controller, you need to **run the integrated vision module** from the Online tab:
 
 <div align="center">
-    <img src="https://raw.githubusercontent.com/YoshuaNava/rplfloor7_manuals/master/Misc/GrippersCamerasTutorialPictures/RobotStudio-PanelIntegratedVision.PNG" width="480"/>
+    <img src="https://raw.githubusercontent.com/kth-ros-pkg/rplfloor7_manuals/master/Misc/GrippersCamerasTutorialPictures/RobotStudio-PanelIntegratedVision.PNG" width="480"/>
 </div>
 
 When the integrated vision module opens, go to the left panel (where the controller components are shown), and click on the arrow near to "Vision System". If the gripper cameras are working correctly (and haven't been configured yet), you should see the following:
 
 <div align="center">
-    <img src="https://raw.githubusercontent.com/YoshuaNava/rplfloor7_manuals/master/Misc/GrippersCamerasTutorialPictures/RobotStudio-UnconfiguredCameras.PNG" width="480"/>
+    <img src="https://raw.githubusercontent.com/kth-ros-pkg/rplfloor7_manuals/master/Misc/GrippersCamerasTutorialPictures/RobotStudio-UnconfiguredCameras.PNG" width="480"/>
 </div>
 
 ### Cameras network interfaces setup
@@ -33,31 +33,31 @@ When the integrated vision module opens, go to the left panel (where the control
 The first thing that we should do, is to **add the cameras to the internal controller network**, by going to the top panel, and clicking on the option "Add sensor to network" below "Connect". Once there, you should fill the fields in the window that appears with the following parameters:
 
 <div align="center">
-    <img src="https://raw.githubusercontent.com/YoshuaNava/rplfloor7_manuals/master/Misc/GrippersCamerasTutorialPictures/RobotStudio-AddSensorToNetwork.PNG" width="480"/>
+    <img src="https://raw.githubusercontent.com/kth-ros-pkg/rplfloor7_manuals/master/Misc/GrippersCamerasTutorialPictures/RobotStudio-AddSensorToNetwork.PNG" width="480"/>
 </div>
 
 Next, you should **change the cameras host names**, by right-clicking each of them and choosing the option "Rename". 
 
 <div align="center">
-    <img src="https://raw.githubusercontent.com/YoshuaNava/rplfloor7_manuals/master/Misc/GrippersCamerasTutorialPictures/RobotStudio-UnnamedCameras.png" width="800"/>
+    <img src="https://raw.githubusercontent.com/kth-ros-pkg/rplfloor7_manuals/master/Misc/GrippersCamerasTutorialPictures/RobotStudio-UnnamedCameras.png" width="800"/>
 </div>
 
 The left camera name should be ```HandCam_L```, and the right camera ```HandCam_r```:
 
 <div align="center">
-    <img src="https://raw.githubusercontent.com/YoshuaNava/rplfloor7_manuals/master/Misc/GrippersCamerasTutorialPictures/RobotStudio-RenameCamera.PNG" width="480"/>
+    <img src="https://raw.githubusercontent.com/kth-ros-pkg/rplfloor7_manuals/master/Misc/GrippersCamerasTutorialPictures/RobotStudio-RenameCamera.PNG" width="480"/>
 </div>
 
 Now, for each camera you should click on the option "User access settings", and copy this configuration to allow FTP transfers:
 
 <div align="center">
-    <img src="https://raw.githubusercontent.com/YoshuaNava/rplfloor7_manuals/master/Misc/GrippersCamerasTutorialPictures/RobotStudio-UserAccessSettings.png" width="480"/>
+    <img src="https://raw.githubusercontent.com/kth-ros-pkg/rplfloor7_manuals/master/Misc/GrippersCamerasTutorialPictures/RobotStudio-UserAccessSettings.png" width="480"/>
 </div>
 
 Finally, you should do a warm-restart of the internal controller. If everything went well, when the internal controller restarts you should be able to visualize the cameras with their respective host names:
 
 <div align="center">
-    <img src="https://raw.githubusercontent.com/YoshuaNava/rplfloor7_manuals/master/Misc/GrippersCamerasTutorialPictures/RobotStudio-CamerasWithNames.PNG" width="480"/>
+    <img src="https://raw.githubusercontent.com/kth-ros-pkg/rplfloor7_manuals/master/Misc/GrippersCamerasTutorialPictures/RobotStudio-CamerasWithNames.PNG" width="480"/>
 </div>
 
 
@@ -71,18 +71,18 @@ If you, on the other hand, want to set up the camera jobs by yourself, we will i
 First of all, click on the camera of your choice, and then on "New job" (top panel). Then, click on "Setup Image", and set the image/trigger parameters as follows:
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/YoshuaNava/rplfloor7_manuals/master/Misc/GrippersCamerasTutorialPictures/RobotStudio-SetupImage.PNG" width="480"/>
+<img src="https://raw.githubusercontent.com/kth-ros-pkg/rplfloor7_manuals/master/Misc/GrippersCamerasTutorialPictures/RobotStudio-SetupImage.PNG" width="480"/>
 </div>
 
 After that, you should click on the thumbnail "Advanced" in the top panel, and then on "View spreadsheet". After that, you should be able to visualize the camera configuration as a spreadsheet:
 
-<img src="https://raw.githubusercontent.com/YoshuaNava/rplfloor7_manuals/master/Misc/GrippersCamerasTutorialPictures/RobotStudio-CameraSpreadsheet.PNG" width="800"/>
+<img src="https://raw.githubusercontent.com/kth-ros-pkg/rplfloor7_manuals/master/Misc/GrippersCamerasTutorialPictures/RobotStudio-CameraSpreadsheet.PNG" width="800"/>
 </div>
 
 The **FTP** tag that appears is from a camera that has been already configured. In order to make this appear, type in one of the spreadsheet cells "WriteImageFTP", and press ENTER. You should see a window like the following:
 
 
-<img src="https://raw.githubusercontent.com/YoshuaNava/rplfloor7_manuals/master/Misc/GrippersCamerasTutorialPictures/RobotStudio-WriteImageFTP.PNG" width="480"/>
+<img src="https://raw.githubusercontent.com/kth-ros-pkg/rplfloor7_manuals/master/Misc/GrippersCamerasTutorialPictures/RobotStudio-WriteImageFTP.PNG" width="480"/>
 </div>
 
 
@@ -101,7 +101,7 @@ Now, in order to setup the RAPID module for the cameras, load the script ```yumi
 
 The gripper cameras firmware can be a bit picky regarding the type of FTP server you are deploying on your remote PC. To prevent any issues, install the latest version of Cognex In-Sight Explorer, run it, and for each camera, click on the "Sensor" menu, then on "FTP Settings" and allow passive FTP transfers:
 
-<img src="https://raw.githubusercontent.com/YoshuaNava/rplfloor7_manuals/master/Misc/GrippersCamerasTutorialPictures/CognexInsight-PassiveFTPSetup.png" width="800"/>
+<img src="https://raw.githubusercontent.com/kth-ros-pkg/rplfloor7_manuals/master/Misc/GrippersCamerasTutorialPictures/CognexInsight-PassiveFTPSetup.png" width="800"/>
 </div>
 
 ---
