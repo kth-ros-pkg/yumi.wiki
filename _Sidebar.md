@@ -30,3 +30,5 @@
 [[Firmware]]
 
 [[URDF]]
+
+[[Lead-Through mode]]
