@@ -1,5 +1,7 @@
 ### FlexPendant indicates System failure
-It can happen that when you try to power off YuMi there is a writing error, such that the current state of the tasks and motion is not saved properly. This can lead to a system failure state when you power on the robot. To solve this, follow these steps:
+In certain cases, it can happen that when you try to power off YuMi there is a write error, such that the current state of the tasks and motion planner is not saved properly. This can lead to a system failure state when you power on the robot, that prevents you from running the RAPID modules.
+
+To bring your YuMi back to normal, follow these steps:
 1. Install ABB RobotStudio in a PC with Microsoft Windows.
 2. Connect your YuMi robot to the PC with RobotStudio.
 3. Open ABB RobotStudio and choose the "Controller" tab.
@@ -7,7 +9,7 @@ It can happen that when you try to power off YuMi there is a writing error, such
 5. Once YuMi has been detected, ask for write permission, which should be granted using the FlexPendant.
 6. Perform a B-restart from ABB RobotStudio.
 
-The system should restart in a normal state (no failure), without any RAPID tasks loaded. To load again the RAPID tasks follow the instructions in [Firmware], or, if you have one of RPL YuMi's (500577, 500693 or 500694), proceed to restore the respective [firmware backup].
+The system should restart in a normal state (not failure), without any RAPID tasks loaded. To load again the RAPID tasks follow the instructions in [[Firmware]], or, if you have one of RPL YuMi's (500577, 500693 or 500694), proceed to restore the respective [backup](https://github.com/kth-ros-pkg/yumi/tree/egm_modifications/yumi_support/firmware_backups).
 
 
 ### Re-starting the ROS nodes
