@@ -82,7 +82,6 @@ We regularly maintain a number of branches that contain particular features for 
 |:------------------------:|:-----------------:|:---------------------:|
 |  egm_modifications       | Bleeding edge support |  RWS + EGM + gripper cameras + grippers  |
 |  optodaq_sensors         | Optoforce F/T sensors  |  F/T sensors embedded in RobotHW interface and URDF |
-|  project/AUTOMED         |  ---    |   Aluminium pedestal   |
 |  project/FACT            | SSF FACT project  |  Kinect, aluminium pedestal, custom URDF  |
 
 
