@@ -6,6 +6,8 @@
 
 [[Control interfaces]]
 
+[[Control parameters]]
+
 # ROS nodes
 [[Grippers control]]
 
