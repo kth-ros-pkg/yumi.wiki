@@ -8,4 +8,4 @@ Depending on what you want to use YuMi for, you may make use of one of the follo
 3. **Velocity control through EGM**: This interface has a bandwidth of approximately 250Hz. If you are interested in driving YuMi arms to certain positions quickly and with high dexterity, it might be the best choice. Interface: ROS control, through `JointTrajectoryControllers` or `JointVelocityControllers`.
 
 
-All control interfaces are fully compatible with `MoveIt!`, given that you use JointTrajectoryControllers for driving the arms of your YuMi.
+All control interfaces are fully compatible with [MoveIt!](https://github.com/kth-ros-pkg/yumi/wiki/MoveIt%21), given that you use JointTrajectoryControllers for driving the arms of your YuMi.
