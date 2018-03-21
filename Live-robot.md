@@ -1,11 +1,9 @@
 # Index
 * [Starting the RAPID scripts (IMPORTANT)](https://github.com/kth-ros-pkg/yumi/wiki/Live-robot#starting-the-rapid-scripts-important)
 * Real robot nodes
+  * [ABB driver interface](https://github.com/kth-ros-pkg/yumi/wiki/Live-robot#abb-driver-interface)
   * [RWS interface](https://github.com/kth-ros-pkg/yumi/wiki/Live-robot#rws-interface)
   * [EGM interface](https://github.com/kth-ros-pkg/yumi/wiki/Live-robot#egm-interface)
-    * [Trajectory velocity controllers](https://github.com/kth-ros-pkg/yumi/wiki/Live-robot#trajectory-velocity-controllers)
-    * [Pure velocity controllers](https://github.com/kth-ros-pkg/yumi/wiki/Live-robot#pure-velocity-controllers)
-* Other relevant information
   * [Re-starting the ROS nodes](https://github.com/kth-ros-pkg/yumi/wiki/Live-robot#re-starting-the-ros-nodes)
   * [Motion supervision](https://github.com/kth-ros-pkg/yumi/wiki/Live-robot#motion-supervision)
   * [Joint limits](https://github.com/kth-ros-pkg/yumi/wiki/Live-robot#joint-limits)
@@ -33,7 +31,7 @@ Depending on the type of interface installed on YuMi you have to run a different
 
 ### ABB driver interface
 
-This interface allows position control of the joints by means of trajectory position controllers.
+This interface allows position control of the joints by means of a `position_controllers/JointTrajectoryController` per arm.
 
 ```
 roslaunch yumi_support robot_interface.launch
@@ -42,13 +40,43 @@ roslaunch yumi_support robot_interface.launch
 **Note**: additional to this, the parameters ```MAX_NUM_JOINTS``` of ```industrial_core/simple_message/include/simple_message/joint_data.h``` must have a value of ```10```.
 
 
+
+### RWS interface
+
+**Important**: Make sure that you have followed the steps described in [[Network setup]]
+
+The RWS interface allows ~10Hz position control of the joints. The reactiveness of the robot can be relatively high, so, to move smoothly send a trajectory with a good number of waypoints between start and goal positions.
+
+By default, `position_controllers/JointTrajectoryController` per arm (1) and `position_controllers/JointPositionController` per joint (2) can be loaded with our launchfiles.
+
+#### Trajectory position controllers per arm (1)
+
+
+```
+roslaunch yumi_launch yumi_traj_pos_control.launch
+```
+
+
+
+#### Individual position controllers per joint (2)
+```
+roslaunch yumi_launch yumi_pos_control.launch
+```
+
+**Note**: additional to this, the parameters `MAX_NUM_JOINTS` of `industrial_core/simple_message/include/simple_message/joint_data.h` must have a value of ```10```.
+
+
+
+
 ### EGM interface
 
 **Important**: Make sure that you have followed the steps described in [[Network setup]]
 
-The EGM interface allows direct velocity control of the joints. You can use velocity controllers of any type, including those that translate position references to velocity references. By default, trajectory velocity and joint velocity controllers can be loaded with our launchfiles.
+The EGM interface allows ~250Hz velocity control of the joints. You can use velocity controllers of any type, including those that translate position references to velocity references, like `velocity_controllers/JointPositionController`.
 
-#### Trajectory velocity controllers
+By default, a `velocity_controllers/JointTrajectoryController` per arm (1) and `velocity_controllers/JointVelocityController` per joint (2) can be loaded with our launchfiles.
+
+#### Trajectory velocity controllers per arm (1)
 
 
 ```
@@ -57,11 +85,10 @@ roslaunch yumi_launch yumi_traj_vel_control.launch
 
 
 
-#### Pure velocity controllers
+#### Individual velocity controllers per joint (2)
 ```
 roslaunch yumi_launch yumi_vel_control.launch
 ```
 
 **Note**: additional to this, the parameters ```MAX_NUM_JOINTS``` of ```industrial_core/simple_message/include/simple_message/joint_data.h``` must have a value of ```20```. This is already done if you clone the OrebroUniversity fork of industrial_core.
-
 
