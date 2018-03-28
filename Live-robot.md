@@ -63,7 +63,7 @@ roslaunch yumi_launch yumi_traj_pos_control.launch
 roslaunch yumi_launch yumi_pos_control.launch
 ```
 
-**Note**: additional to this, the parameters `MAX_NUM_JOINTS` of `industrial_core/simple_message/include/simple_message/joint_data.h` must have a value of ```10```.
+**Note**: additional to this, the parameters `MAX_NUM_JOINTS` of `industrial_core/simple_message/include/simple_message/joint_data.h` must have a value of ```20```.
 
 
 
