@@ -18,34 +18,33 @@ sudo apt-get install \
         python-pip \
         protobuf-compiler \
         protobuf-c-compiler \
-        ros-kinetic-assimp-devel \
-        ros-kinetic-control-toolbox \
-        ros-kinetic-controller-interface \
-        ros-kinetic-controller-manager \
-        ros-kinetic-effort-controllers \
-        ros-kinetic-force-torque-sensor-controller \
-        ros-kinetic-gazebo-ros-control \
-        ros-kinetic-joint-limits-interface \
-        ros-kinetic-joint-state-publisher \
-        ros-kinetic-joint-state-controller \
-        ros-kinetic-joint-trajectory-controller \
-        ros-kinetic-moveit-commander \
-        ros-kinetic-moveit-core \
-        ros-kinetic-moveit-planners \
-        ros-kinetic-moveit-ros-move-group \
-        ros-kinetic-moveit-ros-planning \
-        ros-kinetic-moveit-ros-visualization \
-        ros-kinetic-moveit-simple-controller-manager \
-        ros-kinetic-position-controllers \
-        ros-kinetic-rqt-joint-trajectory-controller \
-        ros-kinetic-transmission-interface \
-        ros-kinetic-velocity-controllers 
+        ros-$ROS_DISTRO-control-toolbox \
+        ros-$ROS_DISTRO-controller-interface \
+        ros-$ROS_DISTRO-controller-manager \
+        ros-$ROS_DISTRO-effort-controllers \
+        ros-$ROS_DISTRO-force-torque-sensor-controller \
+        ros-$ROS_DISTRO-gazebo-ros-control \
+        ros-$ROS_DISTRO-joint-limits-interface \
+        ros-$ROS_DISTRO-joint-state-publisher \
+        ros-$ROS_DISTRO-joint-state-controller \
+        ros-$ROS_DISTRO-joint-trajectory-controller \
+        ros-$ROS_DISTRO-moveit-commander \
+        ros-$ROS_DISTRO-moveit-core \
+        ros-$ROS_DISTRO-moveit-planners \
+        ros-$ROS_DISTRO-moveit-ros-move-group \
+        ros-$ROS_DISTRO-moveit-ros-planning \
+        ros-$ROS_DISTRO-moveit-ros-visualization \
+        ros-$ROS_DISTRO-moveit-simple-controller-manager \
+        ros-$ROS_DISTRO-position-controllers \
+        ros-$ROS_DISTRO-rqt-joint-trajectory-controller \
+        ros-$ROS_DISTRO-transmission-interface \
+        ros-$ROS_DISTRO-velocity-controllers 
 ```
 
 
 ```
-sudo pip install pyftpdlib
-sudo pip install --upgrade pyassimp
+pip install --user pyftpdlib
+pip install --user --upgrade pyassimp
 ```
 
 # Create the YuMi ROS Workspace
