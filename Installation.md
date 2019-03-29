@@ -98,7 +98,7 @@ cd $YUMI_WS/src
 git clone https://github.com/kth-ros-pkg/optoforce.git
 git clone https://github.com/kth-ros-pkg/optoforce_ros.git
 git clone https://github.com/kth-ros-pkg/etherdaq_ros.git
-git clone https://github.com/YoshuaNava/force_torque_tools.git
+git clone https://github.com/kth-ros-pkg/force_torque_tools
 ```
 
 
