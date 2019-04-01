@@ -64,3 +64,7 @@ If you want to gather information about EGM performance, you can do so by subscr
 ```
 /yumi/egm_control_period 
 ```
+
+### REQUIRED process [yumi/yumi_hw-3] has died!
+
+Might be a problem with ros_control/ros_controllers. Install from source. 
