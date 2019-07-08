@@ -27,6 +27,10 @@ sudo ifdown <interface>
 sudo ifup <interface>
 ```
 
+## Setting up the Optodaq addresses
 
-
-
+You will need to edit your `/etc/hosts` file with the following:
+```
+192.168.125.3 OPTODAQ-LEFT 
+192.168.125.4 OPTODAQ-RIGHT 
+```
