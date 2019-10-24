@@ -70,9 +70,16 @@ git clone https://github.com/OrebroUniversity/industrial_core.git
 sed -i '4 i add_compile_options(-std=c++11)' industrial_core/industrial_trajectory_filters/CMakeLists.txt
 git clone https://github.com/ros-industrial/abb.git
 rm -rf abb/abb_irb4400_support abb/abb_resources
-git clone git@gits-15.sys.kth.se:RPL-Internal/abb_experimental.git  ## You need to set up your KTH-git public key first
 git clone https://github.com/kth-ros-pkg/yumi.git
 ```
+
+**If you are RPL staff you have access to the EGM interface. In this case, clone the following (private!) repository:**
+
+```
+git clone git@gits-15.sys.kth.se:RPL-Internal/abb_experimental.git  ## You need to set up your KTH-git public key first
+```
+
+**If you are not RPL staff, this open-source package enables you to use the ABB and RWS drivers. You can install those drivers by following the instructions [here](https://github.com/kth-ros-pkg/yumi/wiki/Firmware). To use EGM, you'll have to purchase it from ABB, and request support from them, not from KTH or any maintainer of this repository.**
 
 We regularly maintain a number of branches that contain particular features for projects within our lab. These are:
 
