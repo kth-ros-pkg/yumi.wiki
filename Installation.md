@@ -5,7 +5,6 @@
 * [Clone the YuMi ROS packages](https://github.com/kth-ros-pkg/yumi/wiki/Installation#clone-the-yumi-ros-packages)
 * [Build everything](https://github.com/kth-ros-pkg/yumi/wiki/Installation#build-everything)
 * [Checkout recent changes in the yumi package](https://github.com/kth-ros-pkg/yumi/wiki/Installation#checkout-recent-changes-in-the-yumi-package)
-* [Installation fixes for **Ubuntu 18.04/20.04**](https://github.com/kth-ros-pkg/yumi/issues/66)
 
 # Dependencies
 
